@@ -1,0 +1,2915 @@
+{
+ "atualizado_em": "2026-12-14T16:17:32-03:00",
+ "coleta_ate": "2026-12-14T16:13:49-03:00",
+ "total": 8601,
+ "unidades": [
+  {
+   "slug": "reitoria",
+   "nome": "Reitoria",
+   "portal": "https://ifbaiano.edu.br/portal",
+   "total": 1938,
+   "marcas": {
+    "horizontal": "assets/marcas/reitoria-horizontal.png",
+    "horizontal_branca": "assets/marcas/reitoria-horizontal-branca.png",
+    "vertical": "assets/marcas/reitoria-vertical.png",
+    "vertical_branca": "assets/marcas/reitoria-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "alagoinhas",
+   "nome": "Alagoinhas",
+   "portal": "https://www.ifbaiano.edu.br/unidades/alagoinhas",
+   "total": 265,
+   "marcas": {
+    "horizontal": "assets/marcas/alagoinhas-horizontal.png",
+    "horizontal_branca": "assets/marcas/alagoinhas-horizontal-branca.png",
+    "vertical": "assets/marcas/alagoinhas-vertical.png",
+    "vertical_branca": "assets/marcas/alagoinhas-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "bom-jesus-da-lapa",
+   "nome": "Bom Jesus da Lapa",
+   "portal": "https://www.ifbaiano.edu.br/unidades/lapa",
+   "total": 1353,
+   "marcas": {
+    "horizontal": "assets/marcas/bom-jesus-da-lapa-horizontal.png",
+    "horizontal_branca": "assets/marcas/bom-jesus-da-lapa-horizontal-branca.png",
+    "vertical": "assets/marcas/bom-jesus-da-lapa-vertical.png",
+    "vertical_branca": "assets/marcas/bom-jesus-da-lapa-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "catu",
+   "nome": "Catu",
+   "portal": "https://www.ifbaiano.edu.br/unidades/catu",
+   "total": 11,
+   "marcas": {
+    "horizontal": "assets/marcas/catu-horizontal.png",
+    "horizontal_branca": "assets/marcas/catu-horizontal-branca.png",
+    "vertical": "assets/marcas/catu-vertical.png",
+    "vertical_branca": "assets/marcas/catu-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "governador-mangabeira",
+   "nome": "Governador Mangabeira",
+   "portal": "https://www.ifbaiano.edu.br/unidades/gmb",
+   "total": 812,
+   "marcas": {
+    "horizontal": "assets/marcas/governador-mangabeira-horizontal.png",
+    "horizontal_branca": "assets/marcas/governador-mangabeira-horizontal-branca.png",
+    "vertical": "assets/marcas/governador-mangabeira-vertical.png",
+    "vertical_branca": "assets/marcas/governador-mangabeira-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "guanambi",
+   "nome": "Guanambi",
+   "portal": "https://www.ifbaiano.edu.br/unidades/guanambi",
+   "total": 30,
+   "marcas": {
+    "horizontal": "assets/marcas/guanambi-horizontal.png",
+    "horizontal_branca": "assets/marcas/guanambi-horizontal-branca.png",
+    "vertical": "assets/marcas/guanambi-vertical.png",
+    "vertical_branca": "assets/marcas/guanambi-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "itaberaba",
+   "nome": "Itaberaba",
+   "portal": "https://www.ifbaiano.edu.br/unidades/itaberaba",
+   "total": 393,
+   "marcas": {
+    "horizontal": "assets/marcas/itaberaba-horizontal.png",
+    "horizontal_branca": "assets/marcas/itaberaba-horizontal-branca.png",
+    "vertical": "assets/marcas/itaberaba-vertical.png",
+    "vertical_branca": "assets/marcas/itaberaba-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "itapetinga",
+   "nome": "Itapetinga",
+   "portal": "https://www.ifbaiano.edu.br/unidades/itapetinga",
+   "total": 811,
+   "marcas": {
+    "horizontal": "assets/marcas/itapetinga-horizontal.png",
+    "horizontal_branca": "assets/marcas/itapetinga-horizontal-branca.png",
+    "vertical": "assets/marcas/itapetinga-vertical.png",
+    "vertical_branca": "assets/marcas/itapetinga-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "santa-ines",
+   "nome": "Santa Inês",
+   "portal": "https://www.ifbaiano.edu.br/unidades/santaines",
+   "total": 107,
+   "marcas": {
+    "horizontal": "assets/marcas/santa-ines-horizontal.png",
+    "horizontal_branca": "assets/marcas/santa-ines-horizontal-branca.png",
+    "vertical": "assets/marcas/santa-ines-vertical.png",
+    "vertical_branca": "assets/marcas/santa-ines-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "senhor-do-bonfim",
+   "nome": "Senhor do Bonfim",
+   "portal": "https://www.ifbaiano.edu.br/unidades/bonfim",
+   "total": 1280,
+   "marcas": {
+    "horizontal": "assets/marcas/senhor-do-bonfim-horizontal.png",
+    "horizontal_branca": "assets/marcas/senhor-do-bonfim-horizontal-branca.png",
+    "vertical": "assets/marcas/senhor-do-bonfim-vertical.png",
+    "vertical_branca": "assets/marcas/senhor-do-bonfim-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "serrinha",
+   "nome": "Serrinha",
+   "portal": "https://www.ifbaiano.edu.br/unidades/serrinha",
+   "total": 527,
+   "marcas": {
+    "horizontal": "assets/marcas/serrinha-horizontal.png",
+    "horizontal_branca": "assets/marcas/serrinha-horizontal-branca.png",
+    "vertical": "assets/marcas/serrinha-vertical.png",
+    "vertical_branca": "assets/marcas/serrinha-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "teixeira-de-freitas",
+   "nome": "Teixeira de Freitas",
+   "portal": "https://www.ifbaiano.edu.br/unidades/teixeira",
+   "total": 19,
+   "marcas": {
+    "horizontal": "assets/marcas/teixeira-de-freitas-horizontal.png",
+    "horizontal_branca": "assets/marcas/teixeira-de-freitas-horizontal-branca.png",
+    "vertical": "assets/marcas/teixeira-de-freitas-vertical.png",
+    "vertical_branca": "assets/marcas/teixeira-de-freitas-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "urucuca",
+   "nome": "Uruçuca",
+   "portal": "https://www.ifbaiano.edu.br/unidades/urucuca",
+   "total": 49,
+   "marcas": {
+    "horizontal": "assets/marcas/urucuca-horizontal.png",
+    "horizontal_branca": "assets/marcas/urucuca-horizontal-branca.png",
+    "vertical": "assets/marcas/urucuca-vertical.png",
+    "vertical_branca": "assets/marcas/urucuca-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "valenca",
+   "nome": "Valença",
+   "portal": "https://www.ifbaiano.edu.br/unidades/valenca",
+   "total": 672,
+   "marcas": {
+    "horizontal": "assets/marcas/valenca-horizontal.png",
+    "horizontal_branca": "assets/marcas/valenca-horizontal-branca.png",
+    "vertical": "assets/marcas/valenca-vertical.png",
+    "vertical_branca": "assets/marcas/valenca-vertical-branca.png"
+   }
+  },
+  {
+   "slug": "xique-xique",
+   "nome": "Xique-Xique",
+   "portal": "https://www.ifbaiano.edu.br/unidades/xique-xique",
+   "total": 334,
+   "marcas": {
+    "horizontal": "assets/marcas/xique-xique-horizontal.png",
+    "horizontal_branca": "assets/marcas/xique-xique-horizontal-branca.png",
+    "vertical": "assets/marcas/xique-xique-vertical.png",
+    "vertical_branca": "assets/marcas/xique-xique-vertical-branca.png"
+   }
+  }
+ ],
+ "meses": [
+  {
+   "mes": "2026-12",
+   "arquivo": "noticias/2026/2026-12.json",
+   "total": 46,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 1,
+    "governador-mangabeira": 1,
+    "guanambi": 3,
+    "itaberaba": 1,
+    "itapetinga": 1,
+    "reitoria": 16,
+    "santa-ines": 15,
+    "senhor-do-bonfim": 3,
+    "urucuca": 4
+   }
+  },
+  {
+   "mes": "2026-11",
+   "arquivo": "noticias/2026/2026-11.json",
+   "total": 87,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 1,
+    "catu": 2,
+    "governador-mangabeira": 2,
+    "guanambi": 9,
+    "itaberaba": 1,
+    "itapetinga": 17,
+    "reitoria": 21,
+    "santa-ines": 14,
+    "senhor-do-bonfim": 2,
+    "teixeira-de-freitas": 3,
+    "urucuca": 10,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2026-10",
+   "arquivo": "noticias/2026/2026-10.json",
+   "total": 85,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 3,
+    "catu": 3,
+    "governador-mangabeira": 2,
+    "guanambi": 4,
+    "itaberaba": 1,
+    "itapetinga": 21,
+    "reitoria": 19,
+    "santa-ines": 18,
+    "senhor-do-bonfim": 4,
+    "teixeira-de-freitas": 2,
+    "urucuca": 5,
+    "valenca": 1,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2026-09",
+   "arquivo": "noticias/2026/2026-09.json",
+   "total": 68,
+   "por_unidade": {
+    "alagoinhas": 5,
+    "bom-jesus-da-lapa": 3,
+    "governador-mangabeira": 1,
+    "guanambi": 4,
+    "itaberaba": 4,
+    "itapetinga": 7,
+    "reitoria": 19,
+    "santa-ines": 13,
+    "senhor-do-bonfim": 1,
+    "serrinha": 1,
+    "teixeira-de-freitas": 2,
+    "urucuca": 8
+   }
+  },
+  {
+   "mes": "2026-08",
+   "arquivo": "noticias/2026/2026-08.json",
+   "total": 62,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 1,
+    "catu": 4,
+    "governador-mangabeira": 1,
+    "guanambi": 2,
+    "itapetinga": 2,
+    "reitoria": 22,
+    "santa-ines": 13,
+    "senhor-do-bonfim": 5,
+    "teixeira-de-freitas": 7,
+    "urucuca": 2,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2026-07",
+   "arquivo": "noticias/2026/2026-07.json",
+   "total": 105,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 2,
+    "governador-mangabeira": 3,
+    "guanambi": 7,
+    "itapetinga": 3,
+    "reitoria": 27,
+    "santa-ines": 22,
+    "senhor-do-bonfim": 5,
+    "teixeira-de-freitas": 5,
+    "urucuca": 7,
+    "valenca": 13,
+    "xique-xique": 9
+   }
+  },
+  {
+   "mes": "2026-06",
+   "arquivo": "noticias/2026/2026-06.json",
+   "total": 44,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 1,
+    "guanambi": 1,
+    "itaberaba": 1,
+    "itapetinga": 9,
+    "reitoria": 17,
+    "urucuca": 4,
+    "valenca": 2,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2026-05",
+   "arquivo": "noticias/2026/2026-05.json",
+   "total": 47,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 2,
+    "catu": 2,
+    "governador-mangabeira": 1,
+    "itaberaba": 1,
+    "itapetinga": 8,
+    "reitoria": 17,
+    "senhor-do-bonfim": 9,
+    "urucuca": 2,
+    "xique-xique": 4
+   }
+  },
+  {
+   "mes": "2026-04",
+   "arquivo": "noticias/2026/2026-04.json",
+   "total": 49,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 1,
+    "governador-mangabeira": 1,
+    "itaberaba": 2,
+    "itapetinga": 1,
+    "reitoria": 25,
+    "santa-ines": 2,
+    "senhor-do-bonfim": 5,
+    "serrinha": 1,
+    "urucuca": 3,
+    "xique-xique": 5
+   }
+  },
+  {
+   "mes": "2026-03",
+   "arquivo": "noticias/2026/2026-03.json",
+   "total": 44,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 2,
+    "itaberaba": 3,
+    "itapetinga": 7,
+    "reitoria": 21,
+    "santa-ines": 1,
+    "senhor-do-bonfim": 3,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2026-02",
+   "arquivo": "noticias/2026/2026-02.json",
+   "total": 39,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 2,
+    "governador-mangabeira": 2,
+    "itaberaba": 3,
+    "itapetinga": 5,
+    "reitoria": 16,
+    "santa-ines": 1,
+    "senhor-do-bonfim": 8,
+    "urucuca": 1
+   }
+  },
+  {
+   "mes": "2026-01",
+   "arquivo": "noticias/2026/2026-01.json",
+   "total": 24,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 2,
+    "itapetinga": 2,
+    "reitoria": 14,
+    "senhor-do-bonfim": 5
+   }
+  },
+  {
+   "mes": "2025-12",
+   "arquivo": "noticias/2025/2025-12.json",
+   "total": 45,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 1,
+    "itaberaba": 3,
+    "itapetinga": 4,
+    "reitoria": 26,
+    "senhor-do-bonfim": 10,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2025-11",
+   "arquivo": "noticias/2025/2025-11.json",
+   "total": 35,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 2,
+    "itaberaba": 1,
+    "itapetinga": 3,
+    "reitoria": 17,
+    "santa-ines": 1,
+    "senhor-do-bonfim": 6,
+    "valenca": 1,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2025-10",
+   "arquivo": "noticias/2025/2025-10.json",
+   "total": 51,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 2,
+    "governador-mangabeira": 1,
+    "itaberaba": 1,
+    "itapetinga": 10,
+    "reitoria": 25,
+    "senhor-do-bonfim": 8,
+    "xique-xique": 4
+   }
+  },
+  {
+   "mes": "2025-09",
+   "arquivo": "noticias/2025/2025-09.json",
+   "total": 48,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 2,
+    "governador-mangabeira": 3,
+    "itaberaba": 1,
+    "itapetinga": 14,
+    "reitoria": 18,
+    "santa-ines": 1,
+    "senhor-do-bonfim": 3,
+    "valenca": 2,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2025-08",
+   "arquivo": "noticias/2025/2025-08.json",
+   "total": 37,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 1,
+    "itaberaba": 1,
+    "itapetinga": 9,
+    "reitoria": 14,
+    "senhor-do-bonfim": 7,
+    "valenca": 4,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2025-07",
+   "arquivo": "noticias/2025/2025-07.json",
+   "total": 57,
+   "por_unidade": {
+    "alagoinhas": 5,
+    "bom-jesus-da-lapa": 2,
+    "governador-mangabeira": 3,
+    "itaberaba": 3,
+    "itapetinga": 7,
+    "reitoria": 25,
+    "senhor-do-bonfim": 10,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2025-06",
+   "arquivo": "noticias/2025/2025-06.json",
+   "total": 38,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 2,
+    "itapetinga": 1,
+    "reitoria": 25,
+    "senhor-do-bonfim": 4
+   }
+  },
+  {
+   "mes": "2025-05",
+   "arquivo": "noticias/2025/2025-05.json",
+   "total": 65,
+   "por_unidade": {
+    "alagoinhas": 4,
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 1,
+    "itaberaba": 1,
+    "itapetinga": 14,
+    "reitoria": 25,
+    "santa-ines": 1,
+    "senhor-do-bonfim": 10,
+    "serrinha": 1,
+    "valenca": 2,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2025-04",
+   "arquivo": "noticias/2025/2025-04.json",
+   "total": 43,
+   "por_unidade": {
+    "governador-mangabeira": 2,
+    "itaberaba": 4,
+    "itapetinga": 6,
+    "reitoria": 20,
+    "senhor-do-bonfim": 5,
+    "serrinha": 1,
+    "valenca": 4,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2025-03",
+   "arquivo": "noticias/2025/2025-03.json",
+   "total": 45,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 1,
+    "itapetinga": 1,
+    "reitoria": 28,
+    "santa-ines": 1,
+    "senhor-do-bonfim": 5,
+    "serrinha": 1,
+    "valenca": 1,
+    "xique-xique": 5
+   }
+  },
+  {
+   "mes": "2025-02",
+   "arquivo": "noticias/2025/2025-02.json",
+   "total": 46,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "governador-mangabeira": 1,
+    "itaberaba": 2,
+    "itapetinga": 2,
+    "reitoria": 24,
+    "senhor-do-bonfim": 11,
+    "valenca": 3,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2025-01",
+   "arquivo": "noticias/2025/2025-01.json",
+   "total": 38,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 1,
+    "governador-mangabeira": 1,
+    "itaberaba": 1,
+    "itapetinga": 9,
+    "reitoria": 16,
+    "senhor-do-bonfim": 8,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2024-12",
+   "arquivo": "noticias/2024/2024-12.json",
+   "total": 52,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 1,
+    "governador-mangabeira": 4,
+    "itaberaba": 3,
+    "itapetinga": 5,
+    "reitoria": 27,
+    "senhor-do-bonfim": 6,
+    "serrinha": 2,
+    "valenca": 2,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2024-11",
+   "arquivo": "noticias/2024/2024-11.json",
+   "total": 48,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 1,
+    "governador-mangabeira": 2,
+    "itaberaba": 1,
+    "itapetinga": 3,
+    "reitoria": 27,
+    "senhor-do-bonfim": 10,
+    "urucuca": 1,
+    "valenca": 1,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2024-10",
+   "arquivo": "noticias/2024/2024-10.json",
+   "total": 56,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 2,
+    "itapetinga": 6,
+    "reitoria": 27,
+    "senhor-do-bonfim": 8,
+    "serrinha": 1,
+    "valenca": 8,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2024-09",
+   "arquivo": "noticias/2024/2024-09.json",
+   "total": 69,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 3,
+    "itaberaba": 4,
+    "itapetinga": 9,
+    "reitoria": 24,
+    "senhor-do-bonfim": 9,
+    "serrinha": 5,
+    "valenca": 3,
+    "xique-xique": 4
+   }
+  },
+  {
+   "mes": "2024-08",
+   "arquivo": "noticias/2024/2024-08.json",
+   "total": 69,
+   "por_unidade": {
+    "alagoinhas": 5,
+    "bom-jesus-da-lapa": 7,
+    "governador-mangabeira": 2,
+    "itaberaba": 3,
+    "itapetinga": 7,
+    "reitoria": 34,
+    "senhor-do-bonfim": 5,
+    "serrinha": 3,
+    "valenca": 1,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2024-07",
+   "arquivo": "noticias/2024/2024-07.json",
+   "total": 45,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 6,
+    "governador-mangabeira": 7,
+    "itaberaba": 1,
+    "itapetinga": 2,
+    "reitoria": 20,
+    "senhor-do-bonfim": 2,
+    "serrinha": 1,
+    "valenca": 4
+   }
+  },
+  {
+   "mes": "2024-06",
+   "arquivo": "noticias/2024/2024-06.json",
+   "total": 11,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 3,
+    "itaberaba": 1,
+    "reitoria": 5,
+    "serrinha": 1,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2024-05",
+   "arquivo": "noticias/2024/2024-05.json",
+   "total": 22,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 1,
+    "governador-mangabeira": 5,
+    "itaberaba": 1,
+    "itapetinga": 1,
+    "reitoria": 5,
+    "senhor-do-bonfim": 4,
+    "valenca": 3
+   }
+  },
+  {
+   "mes": "2024-04",
+   "arquivo": "noticias/2024/2024-04.json",
+   "total": 51,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 11,
+    "governador-mangabeira": 5,
+    "itaberaba": 1,
+    "itapetinga": 8,
+    "reitoria": 8,
+    "senhor-do-bonfim": 5,
+    "serrinha": 3,
+    "valenca": 1,
+    "xique-xique": 6
+   }
+  },
+  {
+   "mes": "2024-03",
+   "arquivo": "noticias/2024/2024-03.json",
+   "total": 60,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 1,
+    "governador-mangabeira": 7,
+    "itaberaba": 2,
+    "itapetinga": 2,
+    "reitoria": 27,
+    "senhor-do-bonfim": 3,
+    "serrinha": 2,
+    "valenca": 6,
+    "xique-xique": 8
+   }
+  },
+  {
+   "mes": "2024-02",
+   "arquivo": "noticias/2024/2024-02.json",
+   "total": 42,
+   "por_unidade": {
+    "governador-mangabeira": 4,
+    "reitoria": 26,
+    "santa-ines": 2,
+    "senhor-do-bonfim": 4,
+    "serrinha": 4,
+    "valenca": 2
+   }
+  },
+  {
+   "mes": "2024-01",
+   "arquivo": "noticias/2024/2024-01.json",
+   "total": 38,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 3,
+    "governador-mangabeira": 3,
+    "itaberaba": 2,
+    "itapetinga": 2,
+    "reitoria": 21,
+    "senhor-do-bonfim": 3,
+    "serrinha": 1,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2023-12",
+   "arquivo": "noticias/2023/2023-12.json",
+   "total": 48,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 3,
+    "itapetinga": 1,
+    "reitoria": 22,
+    "senhor-do-bonfim": 4,
+    "serrinha": 5,
+    "valenca": 6,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2023-11",
+   "arquivo": "noticias/2023/2023-11.json",
+   "total": 50,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 2,
+    "governador-mangabeira": 2,
+    "itaberaba": 2,
+    "itapetinga": 1,
+    "reitoria": 19,
+    "santa-ines": 1,
+    "senhor-do-bonfim": 4,
+    "serrinha": 10,
+    "valenca": 3,
+    "xique-xique": 4
+   }
+  },
+  {
+   "mes": "2023-10",
+   "arquivo": "noticias/2023/2023-10.json",
+   "total": 54,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 3,
+    "governador-mangabeira": 4,
+    "itapetinga": 4,
+    "reitoria": 30,
+    "senhor-do-bonfim": 3,
+    "serrinha": 6,
+    "valenca": 2,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2023-09",
+   "arquivo": "noticias/2023/2023-09.json",
+   "total": 42,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 4,
+    "itaberaba": 1,
+    "itapetinga": 1,
+    "reitoria": 17,
+    "senhor-do-bonfim": 3,
+    "serrinha": 5,
+    "valenca": 5,
+    "xique-xique": 4
+   }
+  },
+  {
+   "mes": "2023-08",
+   "arquivo": "noticias/2023/2023-08.json",
+   "total": 69,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 4,
+    "itaberaba": 1,
+    "itapetinga": 3,
+    "reitoria": 22,
+    "senhor-do-bonfim": 7,
+    "serrinha": 10,
+    "valenca": 13,
+    "xique-xique": 4
+   }
+  },
+  {
+   "mes": "2023-07",
+   "arquivo": "noticias/2023/2023-07.json",
+   "total": 57,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 3,
+    "governador-mangabeira": 5,
+    "itaberaba": 5,
+    "itapetinga": 3,
+    "reitoria": 17,
+    "senhor-do-bonfim": 6,
+    "serrinha": 9,
+    "valenca": 6,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2023-06",
+   "arquivo": "noticias/2023/2023-06.json",
+   "total": 61,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 3,
+    "governador-mangabeira": 6,
+    "itaberaba": 2,
+    "itapetinga": 3,
+    "reitoria": 16,
+    "senhor-do-bonfim": 11,
+    "serrinha": 7,
+    "valenca": 10
+   }
+  },
+  {
+   "mes": "2023-05",
+   "arquivo": "noticias/2023/2023-05.json",
+   "total": 67,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 5,
+    "itaberaba": 1,
+    "itapetinga": 3,
+    "reitoria": 21,
+    "senhor-do-bonfim": 8,
+    "serrinha": 10,
+    "valenca": 6,
+    "xique-xique": 7
+   }
+  },
+  {
+   "mes": "2023-04",
+   "arquivo": "noticias/2023/2023-04.json",
+   "total": 49,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 3,
+    "governador-mangabeira": 7,
+    "itaberaba": 1,
+    "reitoria": 16,
+    "senhor-do-bonfim": 7,
+    "serrinha": 8,
+    "valenca": 4,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2023-03",
+   "arquivo": "noticias/2023/2023-03.json",
+   "total": 73,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 7,
+    "governador-mangabeira": 9,
+    "itaberaba": 1,
+    "itapetinga": 3,
+    "reitoria": 23,
+    "senhor-do-bonfim": 12,
+    "serrinha": 4,
+    "valenca": 10,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2023-02",
+   "arquivo": "noticias/2023/2023-02.json",
+   "total": 47,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 6,
+    "itaberaba": 1,
+    "reitoria": 15,
+    "senhor-do-bonfim": 6,
+    "serrinha": 5,
+    "valenca": 5,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2023-01",
+   "arquivo": "noticias/2023/2023-01.json",
+   "total": 25,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 1,
+    "governador-mangabeira": 1,
+    "itapetinga": 2,
+    "reitoria": 13,
+    "senhor-do-bonfim": 1,
+    "serrinha": 2,
+    "valenca": 3
+   }
+  },
+  {
+   "mes": "2022-12",
+   "arquivo": "noticias/2022/2022-12.json",
+   "total": 38,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 1,
+    "governador-mangabeira": 7,
+    "itaberaba": 2,
+    "reitoria": 16,
+    "senhor-do-bonfim": 3,
+    "serrinha": 1,
+    "valenca": 5,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2022-11",
+   "arquivo": "noticias/2022/2022-11.json",
+   "total": 64,
+   "por_unidade": {
+    "alagoinhas": 5,
+    "bom-jesus-da-lapa": 7,
+    "governador-mangabeira": 1,
+    "itaberaba": 2,
+    "itapetinga": 5,
+    "reitoria": 23,
+    "senhor-do-bonfim": 5,
+    "serrinha": 6,
+    "valenca": 9,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2022-10",
+   "arquivo": "noticias/2022/2022-10.json",
+   "total": 51,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 1,
+    "governador-mangabeira": 3,
+    "itaberaba": 1,
+    "itapetinga": 3,
+    "reitoria": 19,
+    "senhor-do-bonfim": 4,
+    "serrinha": 12,
+    "valenca": 7,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2022-09",
+   "arquivo": "noticias/2022/2022-09.json",
+   "total": 48,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 3,
+    "itapetinga": 3,
+    "reitoria": 12,
+    "senhor-do-bonfim": 6,
+    "serrinha": 7,
+    "valenca": 14,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2022-08",
+   "arquivo": "noticias/2022/2022-08.json",
+   "total": 61,
+   "por_unidade": {
+    "alagoinhas": 6,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 3,
+    "itaberaba": 2,
+    "itapetinga": 3,
+    "reitoria": 17,
+    "senhor-do-bonfim": 2,
+    "serrinha": 12,
+    "valenca": 10,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2022-07",
+   "arquivo": "noticias/2022/2022-07.json",
+   "total": 71,
+   "por_unidade": {
+    "alagoinhas": 8,
+    "bom-jesus-da-lapa": 2,
+    "governador-mangabeira": 7,
+    "itaberaba": 2,
+    "itapetinga": 2,
+    "reitoria": 11,
+    "senhor-do-bonfim": 6,
+    "serrinha": 16,
+    "valenca": 9,
+    "xique-xique": 8
+   }
+  },
+  {
+   "mes": "2022-06",
+   "arquivo": "noticias/2022/2022-06.json",
+   "total": 60,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 11,
+    "itaberaba": 5,
+    "itapetinga": 1,
+    "reitoria": 11,
+    "senhor-do-bonfim": 2,
+    "serrinha": 18,
+    "valenca": 3,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2022-05",
+   "arquivo": "noticias/2022/2022-05.json",
+   "total": 61,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 7,
+    "governador-mangabeira": 9,
+    "itaberaba": 4,
+    "itapetinga": 4,
+    "reitoria": 18,
+    "senhor-do-bonfim": 3,
+    "serrinha": 6,
+    "valenca": 10
+   }
+  },
+  {
+   "mes": "2022-04",
+   "arquivo": "noticias/2022/2022-04.json",
+   "total": 53,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 8,
+    "itaberaba": 5,
+    "itapetinga": 1,
+    "reitoria": 19,
+    "senhor-do-bonfim": 1,
+    "serrinha": 7,
+    "valenca": 6,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2022-03",
+   "arquivo": "noticias/2022/2022-03.json",
+   "total": 76,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 10,
+    "governador-mangabeira": 4,
+    "itaberaba": 10,
+    "itapetinga": 9,
+    "reitoria": 23,
+    "senhor-do-bonfim": 4,
+    "serrinha": 6,
+    "valenca": 6,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2022-02",
+   "arquivo": "noticias/2022/2022-02.json",
+   "total": 52,
+   "por_unidade": {
+    "alagoinhas": 5,
+    "bom-jesus-da-lapa": 7,
+    "governador-mangabeira": 4,
+    "itaberaba": 2,
+    "itapetinga": 1,
+    "reitoria": 14,
+    "senhor-do-bonfim": 6,
+    "serrinha": 4,
+    "valenca": 5,
+    "xique-xique": 4
+   }
+  },
+  {
+   "mes": "2022-01",
+   "arquivo": "noticias/2022/2022-01.json",
+   "total": 27,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 6,
+    "itaberaba": 1,
+    "itapetinga": 1,
+    "reitoria": 8,
+    "senhor-do-bonfim": 2,
+    "valenca": 1,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2021-12",
+   "arquivo": "noticias/2021/2021-12.json",
+   "total": 49,
+   "por_unidade": {
+    "alagoinhas": 11,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 4,
+    "itaberaba": 3,
+    "itapetinga": 6,
+    "reitoria": 9,
+    "senhor-do-bonfim": 2,
+    "serrinha": 6,
+    "valenca": 3
+   }
+  },
+  {
+   "mes": "2021-11",
+   "arquivo": "noticias/2021/2021-11.json",
+   "total": 79,
+   "por_unidade": {
+    "alagoinhas": 4,
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 16,
+    "itaberaba": 12,
+    "itapetinga": 6,
+    "reitoria": 11,
+    "senhor-do-bonfim": 6,
+    "serrinha": 10,
+    "valenca": 3,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2021-10",
+   "arquivo": "noticias/2021/2021-10.json",
+   "total": 72,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 10,
+    "governador-mangabeira": 10,
+    "itaberaba": 7,
+    "itapetinga": 9,
+    "reitoria": 12,
+    "senhor-do-bonfim": 10,
+    "serrinha": 4,
+    "valenca": 2,
+    "xique-xique": 5
+   }
+  },
+  {
+   "mes": "2021-09",
+   "arquivo": "noticias/2021/2021-09.json",
+   "total": 78,
+   "por_unidade": {
+    "alagoinhas": 9,
+    "bom-jesus-da-lapa": 22,
+    "governador-mangabeira": 7,
+    "itaberaba": 6,
+    "itapetinga": 5,
+    "reitoria": 8,
+    "senhor-do-bonfim": 6,
+    "serrinha": 10,
+    "valenca": 5
+   }
+  },
+  {
+   "mes": "2021-08",
+   "arquivo": "noticias/2021/2021-08.json",
+   "total": 99,
+   "por_unidade": {
+    "alagoinhas": 8,
+    "bom-jesus-da-lapa": 14,
+    "governador-mangabeira": 10,
+    "itaberaba": 5,
+    "itapetinga": 8,
+    "reitoria": 23,
+    "senhor-do-bonfim": 5,
+    "serrinha": 16,
+    "valenca": 9,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2021-07",
+   "arquivo": "noticias/2021/2021-07.json",
+   "total": 65,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 9,
+    "governador-mangabeira": 7,
+    "itapetinga": 1,
+    "reitoria": 20,
+    "senhor-do-bonfim": 6,
+    "serrinha": 6,
+    "valenca": 8,
+    "xique-xique": 7
+   }
+  },
+  {
+   "mes": "2021-06",
+   "arquivo": "noticias/2021/2021-06.json",
+   "total": 51,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 10,
+    "itaberaba": 1,
+    "itapetinga": 4,
+    "reitoria": 15,
+    "senhor-do-bonfim": 1,
+    "serrinha": 1,
+    "valenca": 10,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2021-05",
+   "arquivo": "noticias/2021/2021-05.json",
+   "total": 68,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 7,
+    "governador-mangabeira": 8,
+    "itaberaba": 9,
+    "itapetinga": 4,
+    "reitoria": 23,
+    "senhor-do-bonfim": 8,
+    "serrinha": 5,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2021-04",
+   "arquivo": "noticias/2021/2021-04.json",
+   "total": 69,
+   "por_unidade": {
+    "alagoinhas": 4,
+    "bom-jesus-da-lapa": 15,
+    "governador-mangabeira": 6,
+    "itaberaba": 3,
+    "itapetinga": 3,
+    "reitoria": 22,
+    "senhor-do-bonfim": 7,
+    "serrinha": 6,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2021-03",
+   "arquivo": "noticias/2021/2021-03.json",
+   "total": 54,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 12,
+    "governador-mangabeira": 4,
+    "itaberaba": 4,
+    "itapetinga": 2,
+    "reitoria": 20,
+    "serrinha": 5,
+    "xique-xique": 6
+   }
+  },
+  {
+   "mes": "2021-02",
+   "arquivo": "noticias/2021/2021-02.json",
+   "total": 34,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 10,
+    "governador-mangabeira": 2,
+    "itaberaba": 4,
+    "itapetinga": 4,
+    "reitoria": 6,
+    "senhor-do-bonfim": 1,
+    "serrinha": 2,
+    "xique-xique": 5
+   }
+  },
+  {
+   "mes": "2021-01",
+   "arquivo": "noticias/2021/2021-01.json",
+   "total": 35,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 3,
+    "governador-mangabeira": 1,
+    "itaberaba": 1,
+    "itapetinga": 2,
+    "reitoria": 15,
+    "senhor-do-bonfim": 1,
+    "serrinha": 3,
+    "valenca": 2,
+    "xique-xique": 7
+   }
+  },
+  {
+   "mes": "2020-12",
+   "arquivo": "noticias/2020/2020-12.json",
+   "total": 87,
+   "por_unidade": {
+    "alagoinhas": 10,
+    "bom-jesus-da-lapa": 11,
+    "governador-mangabeira": 2,
+    "itaberaba": 7,
+    "itapetinga": 7,
+    "reitoria": 16,
+    "senhor-do-bonfim": 8,
+    "serrinha": 10,
+    "valenca": 6,
+    "xique-xique": 10
+   }
+  },
+  {
+   "mes": "2020-11",
+   "arquivo": "noticias/2020/2020-11.json",
+   "total": 98,
+   "por_unidade": {
+    "alagoinhas": 12,
+    "bom-jesus-da-lapa": 28,
+    "governador-mangabeira": 5,
+    "itaberaba": 7,
+    "itapetinga": 7,
+    "reitoria": 14,
+    "senhor-do-bonfim": 6,
+    "serrinha": 6,
+    "valenca": 3,
+    "xique-xique": 10
+   }
+  },
+  {
+   "mes": "2020-10",
+   "arquivo": "noticias/2020/2020-10.json",
+   "total": 76,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 17,
+    "governador-mangabeira": 5,
+    "itaberaba": 4,
+    "itapetinga": 4,
+    "reitoria": 21,
+    "senhor-do-bonfim": 7,
+    "serrinha": 8,
+    "valenca": 1,
+    "xique-xique": 6
+   }
+  },
+  {
+   "mes": "2020-09",
+   "arquivo": "noticias/2020/2020-09.json",
+   "total": 54,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 10,
+    "governador-mangabeira": 13,
+    "itaberaba": 1,
+    "itapetinga": 7,
+    "reitoria": 6,
+    "senhor-do-bonfim": 8,
+    "serrinha": 2,
+    "valenca": 1,
+    "xique-xique": 4
+   }
+  },
+  {
+   "mes": "2020-08",
+   "arquivo": "noticias/2020/2020-08.json",
+   "total": 63,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 17,
+    "governador-mangabeira": 11,
+    "itaberaba": 8,
+    "itapetinga": 5,
+    "reitoria": 11,
+    "senhor-do-bonfim": 3,
+    "serrinha": 1,
+    "valenca": 1,
+    "xique-xique": 6
+   }
+  },
+  {
+   "mes": "2020-07",
+   "arquivo": "noticias/2020/2020-07.json",
+   "total": 85,
+   "por_unidade": {
+    "alagoinhas": 4,
+    "bom-jesus-da-lapa": 22,
+    "governador-mangabeira": 6,
+    "itaberaba": 2,
+    "itapetinga": 10,
+    "reitoria": 15,
+    "senhor-do-bonfim": 4,
+    "serrinha": 5,
+    "valenca": 6,
+    "xique-xique": 11
+   }
+  },
+  {
+   "mes": "2020-06",
+   "arquivo": "noticias/2020/2020-06.json",
+   "total": 55,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 9,
+    "governador-mangabeira": 2,
+    "itaberaba": 3,
+    "itapetinga": 7,
+    "reitoria": 17,
+    "senhor-do-bonfim": 3,
+    "serrinha": 3,
+    "xique-xique": 10
+   }
+  },
+  {
+   "mes": "2020-05",
+   "arquivo": "noticias/2020/2020-05.json",
+   "total": 56,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 15,
+    "governador-mangabeira": 2,
+    "itaberaba": 5,
+    "itapetinga": 8,
+    "reitoria": 6,
+    "senhor-do-bonfim": 2,
+    "serrinha": 5,
+    "valenca": 2,
+    "xique-xique": 9
+   }
+  },
+  {
+   "mes": "2020-04",
+   "arquivo": "noticias/2020/2020-04.json",
+   "total": 71,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 5,
+    "itaberaba": 35,
+    "itapetinga": 1,
+    "reitoria": 10,
+    "senhor-do-bonfim": 2,
+    "serrinha": 4,
+    "valenca": 2,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2020-03",
+   "arquivo": "noticias/2020/2020-03.json",
+   "total": 66,
+   "por_unidade": {
+    "alagoinhas": 5,
+    "bom-jesus-da-lapa": 12,
+    "governador-mangabeira": 8,
+    "itaberaba": 11,
+    "itapetinga": 2,
+    "reitoria": 11,
+    "senhor-do-bonfim": 4,
+    "serrinha": 5,
+    "valenca": 2,
+    "xique-xique": 6
+   }
+  },
+  {
+   "mes": "2020-02",
+   "arquivo": "noticias/2020/2020-02.json",
+   "total": 42,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 13,
+    "governador-mangabeira": 2,
+    "itaberaba": 4,
+    "itapetinga": 2,
+    "reitoria": 3,
+    "senhor-do-bonfim": 10,
+    "serrinha": 4,
+    "valenca": 2,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2020-01",
+   "arquivo": "noticias/2020/2020-01.json",
+   "total": 33,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 1,
+    "itaberaba": 5,
+    "reitoria": 4,
+    "senhor-do-bonfim": 7,
+    "serrinha": 3,
+    "valenca": 1,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2019-12",
+   "arquivo": "noticias/2019/2019-12.json",
+   "total": 37,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 6,
+    "itaberaba": 7,
+    "itapetinga": 2,
+    "reitoria": 5,
+    "senhor-do-bonfim": 5,
+    "serrinha": 3,
+    "valenca": 2,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2019-11",
+   "arquivo": "noticias/2019/2019-11.json",
+   "total": 42,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 5,
+    "itaberaba": 4,
+    "itapetinga": 6,
+    "reitoria": 5,
+    "senhor-do-bonfim": 9,
+    "serrinha": 2,
+    "urucuca": 1,
+    "valenca": 2,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2019-10",
+   "arquivo": "noticias/2019/2019-10.json",
+   "total": 37,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 13,
+    "governador-mangabeira": 4,
+    "itapetinga": 2,
+    "reitoria": 1,
+    "senhor-do-bonfim": 7,
+    "serrinha": 6,
+    "valenca": 1,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2019-09",
+   "arquivo": "noticias/2019/2019-09.json",
+   "total": 51,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 14,
+    "governador-mangabeira": 4,
+    "itaberaba": 4,
+    "itapetinga": 1,
+    "reitoria": 6,
+    "senhor-do-bonfim": 11,
+    "serrinha": 2,
+    "urucuca": 1,
+    "valenca": 3,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2019-08",
+   "arquivo": "noticias/2019/2019-08.json",
+   "total": 42,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 17,
+    "governador-mangabeira": 5,
+    "itaberaba": 1,
+    "itapetinga": 1,
+    "reitoria": 3,
+    "senhor-do-bonfim": 9,
+    "serrinha": 3,
+    "valenca": 1,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2019-07",
+   "arquivo": "noticias/2019/2019-07.json",
+   "total": 86,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 20,
+    "governador-mangabeira": 15,
+    "itaberaba": 6,
+    "itapetinga": 1,
+    "reitoria": 4,
+    "senhor-do-bonfim": 17,
+    "serrinha": 7,
+    "valenca": 2,
+    "xique-xique": 11
+   }
+  },
+  {
+   "mes": "2019-06",
+   "arquivo": "noticias/2019/2019-06.json",
+   "total": 40,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 6,
+    "governador-mangabeira": 9,
+    "itaberaba": 7,
+    "itapetinga": 2,
+    "reitoria": 5,
+    "senhor-do-bonfim": 7,
+    "serrinha": 1,
+    "valenca": 1,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2019-05",
+   "arquivo": "noticias/2019/2019-05.json",
+   "total": 65,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 14,
+    "governador-mangabeira": 6,
+    "itaberaba": 8,
+    "itapetinga": 1,
+    "reitoria": 11,
+    "senhor-do-bonfim": 13,
+    "serrinha": 6,
+    "valenca": 1,
+    "xique-xique": 4
+   }
+  },
+  {
+   "mes": "2019-04",
+   "arquivo": "noticias/2019/2019-04.json",
+   "total": 78,
+   "por_unidade": {
+    "alagoinhas": 4,
+    "bom-jesus-da-lapa": 34,
+    "governador-mangabeira": 1,
+    "itaberaba": 5,
+    "itapetinga": 1,
+    "reitoria": 8,
+    "senhor-do-bonfim": 16,
+    "serrinha": 6,
+    "valenca": 1,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2019-03",
+   "arquivo": "noticias/2019/2019-03.json",
+   "total": 64,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 24,
+    "governador-mangabeira": 1,
+    "itaberaba": 3,
+    "itapetinga": 4,
+    "reitoria": 4,
+    "senhor-do-bonfim": 14,
+    "serrinha": 7,
+    "valenca": 2,
+    "xique-xique": 4
+   }
+  },
+  {
+   "mes": "2019-02",
+   "arquivo": "noticias/2019/2019-02.json",
+   "total": 42,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 12,
+    "governador-mangabeira": 1,
+    "itaberaba": 1,
+    "itapetinga": 1,
+    "reitoria": 3,
+    "senhor-do-bonfim": 9,
+    "serrinha": 6,
+    "valenca": 2,
+    "xique-xique": 7
+   }
+  },
+  {
+   "mes": "2019-01",
+   "arquivo": "noticias/2019/2019-01.json",
+   "total": 32,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 1,
+    "itaberaba": 3,
+    "itapetinga": 6,
+    "reitoria": 4,
+    "senhor-do-bonfim": 1,
+    "serrinha": 9,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2018-12",
+   "arquivo": "noticias/2018/2018-12.json",
+   "total": 30,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 1,
+    "itaberaba": 2,
+    "itapetinga": 3,
+    "reitoria": 5,
+    "senhor-do-bonfim": 3,
+    "serrinha": 7,
+    "valenca": 2,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2018-11",
+   "arquivo": "noticias/2018/2018-11.json",
+   "total": 37,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 2,
+    "governador-mangabeira": 2,
+    "itaberaba": 2,
+    "itapetinga": 1,
+    "reitoria": 13,
+    "senhor-do-bonfim": 14,
+    "serrinha": 1,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2018-10",
+   "arquivo": "noticias/2018/2018-10.json",
+   "total": 61,
+   "por_unidade": {
+    "alagoinhas": 4,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 4,
+    "itaberaba": 5,
+    "itapetinga": 5,
+    "reitoria": 12,
+    "senhor-do-bonfim": 12,
+    "serrinha": 8,
+    "valenca": 3,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2018-09",
+   "arquivo": "noticias/2018/2018-09.json",
+   "total": 65,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 17,
+    "governador-mangabeira": 1,
+    "itaberaba": 13,
+    "itapetinga": 7,
+    "reitoria": 12,
+    "senhor-do-bonfim": 7,
+    "serrinha": 2,
+    "valenca": 3,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2018-08",
+   "arquivo": "noticias/2018/2018-08.json",
+   "total": 62,
+   "por_unidade": {
+    "alagoinhas": 4,
+    "bom-jesus-da-lapa": 21,
+    "itaberaba": 12,
+    "itapetinga": 1,
+    "reitoria": 10,
+    "senhor-do-bonfim": 6,
+    "serrinha": 5,
+    "valenca": 1,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2018-07",
+   "arquivo": "noticias/2018/2018-07.json",
+   "total": 56,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 11,
+    "governador-mangabeira": 4,
+    "itaberaba": 1,
+    "itapetinga": 1,
+    "reitoria": 11,
+    "senhor-do-bonfim": 14,
+    "serrinha": 5,
+    "valenca": 5,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2018-06",
+   "arquivo": "noticias/2018/2018-06.json",
+   "total": 52,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 14,
+    "governador-mangabeira": 5,
+    "itaberaba": 2,
+    "itapetinga": 3,
+    "reitoria": 13,
+    "senhor-do-bonfim": 1,
+    "serrinha": 4,
+    "valenca": 2,
+    "xique-xique": 6
+   }
+  },
+  {
+   "mes": "2018-05",
+   "arquivo": "noticias/2018/2018-05.json",
+   "total": 59,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 10,
+    "governador-mangabeira": 4,
+    "itaberaba": 7,
+    "itapetinga": 3,
+    "reitoria": 14,
+    "senhor-do-bonfim": 8,
+    "serrinha": 5,
+    "valenca": 4,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2018-04",
+   "arquivo": "noticias/2018/2018-04.json",
+   "total": 44,
+   "por_unidade": {
+    "alagoinhas": 4,
+    "bom-jesus-da-lapa": 10,
+    "governador-mangabeira": 7,
+    "itaberaba": 3,
+    "itapetinga": 2,
+    "reitoria": 2,
+    "senhor-do-bonfim": 10,
+    "serrinha": 3,
+    "valenca": 3
+   }
+  },
+  {
+   "mes": "2018-03",
+   "arquivo": "noticias/2018/2018-03.json",
+   "total": 71,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 9,
+    "governador-mangabeira": 8,
+    "itaberaba": 6,
+    "itapetinga": 19,
+    "reitoria": 9,
+    "senhor-do-bonfim": 11,
+    "serrinha": 3,
+    "valenca": 3,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2018-02",
+   "arquivo": "noticias/2018/2018-02.json",
+   "total": 44,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 6,
+    "itaberaba": 3,
+    "itapetinga": 11,
+    "reitoria": 4,
+    "senhor-do-bonfim": 9,
+    "serrinha": 6,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2018-01",
+   "arquivo": "noticias/2018/2018-01.json",
+   "total": 48,
+   "por_unidade": {
+    "alagoinhas": 5,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 5,
+    "itaberaba": 7,
+    "itapetinga": 4,
+    "reitoria": 5,
+    "senhor-do-bonfim": 6,
+    "serrinha": 5,
+    "valenca": 3,
+    "xique-xique": 3
+   }
+  },
+  {
+   "mes": "2017-12",
+   "arquivo": "noticias/2017/2017-12.json",
+   "total": 25,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 6,
+    "governador-mangabeira": 4,
+    "itapetinga": 2,
+    "reitoria": 3,
+    "senhor-do-bonfim": 1,
+    "serrinha": 3,
+    "valenca": 1,
+    "xique-xique": 4
+   }
+  },
+  {
+   "mes": "2017-11",
+   "arquivo": "noticias/2017/2017-11.json",
+   "total": 34,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 14,
+    "itaberaba": 2,
+    "itapetinga": 2,
+    "reitoria": 6,
+    "senhor-do-bonfim": 2,
+    "serrinha": 2
+   }
+  },
+  {
+   "mes": "2017-10",
+   "arquivo": "noticias/2017/2017-10.json",
+   "total": 60,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 14,
+    "governador-mangabeira": 15,
+    "itaberaba": 1,
+    "itapetinga": 4,
+    "reitoria": 14,
+    "senhor-do-bonfim": 6,
+    "serrinha": 4,
+    "valenca": 1,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2017-09",
+   "arquivo": "noticias/2017/2017-09.json",
+   "total": 80,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 15,
+    "governador-mangabeira": 15,
+    "itaberaba": 1,
+    "itapetinga": 6,
+    "reitoria": 14,
+    "senhor-do-bonfim": 14,
+    "serrinha": 6,
+    "valenca": 5,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2017-08",
+   "arquivo": "noticias/2017/2017-08.json",
+   "total": 89,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 19,
+    "governador-mangabeira": 2,
+    "itaberaba": 4,
+    "itapetinga": 11,
+    "reitoria": 15,
+    "senhor-do-bonfim": 18,
+    "serrinha": 10,
+    "valenca": 7,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2017-07",
+   "arquivo": "noticias/2017/2017-07.json",
+   "total": 49,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 11,
+    "governador-mangabeira": 1,
+    "itaberaba": 5,
+    "itapetinga": 3,
+    "reitoria": 9,
+    "senhor-do-bonfim": 10,
+    "serrinha": 2,
+    "valenca": 6,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2017-06",
+   "arquivo": "noticias/2017/2017-06.json",
+   "total": 52,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 7,
+    "governador-mangabeira": 1,
+    "itaberaba": 6,
+    "itapetinga": 4,
+    "reitoria": 9,
+    "senhor-do-bonfim": 14,
+    "serrinha": 6,
+    "valenca": 4
+   }
+  },
+  {
+   "mes": "2017-05",
+   "arquivo": "noticias/2017/2017-05.json",
+   "total": 81,
+   "por_unidade": {
+    "alagoinhas": 5,
+    "bom-jesus-da-lapa": 14,
+    "governador-mangabeira": 5,
+    "itaberaba": 5,
+    "itapetinga": 1,
+    "reitoria": 15,
+    "senhor-do-bonfim": 13,
+    "serrinha": 16,
+    "valenca": 5,
+    "xique-xique": 2
+   }
+  },
+  {
+   "mes": "2017-04",
+   "arquivo": "noticias/2017/2017-04.json",
+   "total": 54,
+   "por_unidade": {
+    "alagoinhas": 3,
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 5,
+    "itaberaba": 2,
+    "itapetinga": 8,
+    "reitoria": 11,
+    "senhor-do-bonfim": 13,
+    "serrinha": 3,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2017-03",
+   "arquivo": "noticias/2017/2017-03.json",
+   "total": 70,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 9,
+    "governador-mangabeira": 7,
+    "itaberaba": 1,
+    "itapetinga": 13,
+    "reitoria": 11,
+    "senhor-do-bonfim": 22,
+    "serrinha": 5,
+    "valenca": 2
+   }
+  },
+  {
+   "mes": "2017-02",
+   "arquivo": "noticias/2017/2017-02.json",
+   "total": 65,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 16,
+    "governador-mangabeira": 8,
+    "itaberaba": 2,
+    "itapetinga": 12,
+    "reitoria": 8,
+    "senhor-do-bonfim": 11,
+    "serrinha": 4,
+    "valenca": 3,
+    "xique-xique": 1
+   }
+  },
+  {
+   "mes": "2017-01",
+   "arquivo": "noticias/2017/2017-01.json",
+   "total": 22,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 1,
+    "itapetinga": 3,
+    "reitoria": 7,
+    "senhor-do-bonfim": 5
+   }
+  },
+  {
+   "mes": "2016-12",
+   "arquivo": "noticias/2016/2016-12.json",
+   "total": 38,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 3,
+    "itapetinga": 3,
+    "reitoria": 9,
+    "senhor-do-bonfim": 8,
+    "valenca": 9
+   }
+  },
+  {
+   "mes": "2016-11",
+   "arquivo": "noticias/2016/2016-11.json",
+   "total": 56,
+   "por_unidade": {
+    "alagoinhas": 2,
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 10,
+    "itapetinga": 4,
+    "reitoria": 16,
+    "senhor-do-bonfim": 10,
+    "valenca": 9
+   }
+  },
+  {
+   "mes": "2016-10",
+   "arquivo": "noticias/2016/2016-10.json",
+   "total": 52,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 10,
+    "itapetinga": 4,
+    "reitoria": 17,
+    "senhor-do-bonfim": 10,
+    "valenca": 3
+   }
+  },
+  {
+   "mes": "2016-09",
+   "arquivo": "noticias/2016/2016-09.json",
+   "total": 48,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 7,
+    "governador-mangabeira": 11,
+    "itapetinga": 4,
+    "reitoria": 14,
+    "senhor-do-bonfim": 9,
+    "valenca": 2
+   }
+  },
+  {
+   "mes": "2016-08",
+   "arquivo": "noticias/2016/2016-08.json",
+   "total": 51,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 3,
+    "itapetinga": 9,
+    "reitoria": 21,
+    "senhor-do-bonfim": 7,
+    "valenca": 2
+   }
+  },
+  {
+   "mes": "2016-07",
+   "arquivo": "noticias/2016/2016-07.json",
+   "total": 32,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 3,
+    "itapetinga": 1,
+    "reitoria": 12,
+    "senhor-do-bonfim": 3,
+    "valenca": 5
+   }
+  },
+  {
+   "mes": "2016-06",
+   "arquivo": "noticias/2016/2016-06.json",
+   "total": 45,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 16,
+    "governador-mangabeira": 3,
+    "itapetinga": 2,
+    "reitoria": 16,
+    "senhor-do-bonfim": 5,
+    "serrinha": 1,
+    "valenca": 2
+   }
+  },
+  {
+   "mes": "2016-05",
+   "arquivo": "noticias/2016/2016-05.json",
+   "total": 52,
+   "por_unidade": {
+    "alagoinhas": 1,
+    "bom-jesus-da-lapa": 15,
+    "governador-mangabeira": 1,
+    "itapetinga": 2,
+    "reitoria": 19,
+    "senhor-do-bonfim": 7,
+    "serrinha": 1,
+    "valenca": 6
+   }
+  },
+  {
+   "mes": "2016-04",
+   "arquivo": "noticias/2016/2016-04.json",
+   "total": 60,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 14,
+    "governador-mangabeira": 8,
+    "itapetinga": 4,
+    "reitoria": 18,
+    "senhor-do-bonfim": 5,
+    "serrinha": 5,
+    "valenca": 6
+   }
+  },
+  {
+   "mes": "2016-03",
+   "arquivo": "noticias/2016/2016-03.json",
+   "total": 55,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 10,
+    "governador-mangabeira": 6,
+    "itapetinga": 6,
+    "reitoria": 14,
+    "senhor-do-bonfim": 7,
+    "serrinha": 10,
+    "valenca": 2
+   }
+  },
+  {
+   "mes": "2016-02",
+   "arquivo": "noticias/2016/2016-02.json",
+   "total": 24,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 12,
+    "governador-mangabeira": 2,
+    "itapetinga": 3,
+    "reitoria": 3,
+    "senhor-do-bonfim": 1,
+    "serrinha": 2,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2016-01",
+   "arquivo": "noticias/2016/2016-01.json",
+   "total": 15,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 4,
+    "itapetinga": 2,
+    "senhor-do-bonfim": 1
+   }
+  },
+  {
+   "mes": "2015-12",
+   "arquivo": "noticias/2015/2015-12.json",
+   "total": 12,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 7,
+    "senhor-do-bonfim": 3,
+    "valenca": 2
+   }
+  },
+  {
+   "mes": "2015-11",
+   "arquivo": "noticias/2015/2015-11.json",
+   "total": 35,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 16,
+    "governador-mangabeira": 5,
+    "itapetinga": 3,
+    "senhor-do-bonfim": 7,
+    "valenca": 4
+   }
+  },
+  {
+   "mes": "2015-10",
+   "arquivo": "noticias/2015/2015-10.json",
+   "total": 32,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 9,
+    "governador-mangabeira": 6,
+    "itapetinga": 8,
+    "senhor-do-bonfim": 3,
+    "serrinha": 1,
+    "valenca": 5
+   }
+  },
+  {
+   "mes": "2015-09",
+   "arquivo": "noticias/2015/2015-09.json",
+   "total": 18,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 1,
+    "governador-mangabeira": 2,
+    "itapetinga": 12,
+    "senhor-do-bonfim": 1,
+    "valenca": 2
+   }
+  },
+  {
+   "mes": "2015-08",
+   "arquivo": "noticias/2015/2015-08.json",
+   "total": 20,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 2,
+    "itapetinga": 12,
+    "senhor-do-bonfim": 2,
+    "valenca": 4
+   }
+  },
+  {
+   "mes": "2015-07",
+   "arquivo": "noticias/2015/2015-07.json",
+   "total": 48,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 34,
+    "governador-mangabeira": 6,
+    "itapetinga": 2,
+    "senhor-do-bonfim": 5,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2015-06",
+   "arquivo": "noticias/2015/2015-06.json",
+   "total": 22,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 9,
+    "governador-mangabeira": 4,
+    "itapetinga": 5,
+    "senhor-do-bonfim": 3,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2015-05",
+   "arquivo": "noticias/2015/2015-05.json",
+   "total": 27,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 10,
+    "governador-mangabeira": 8,
+    "itapetinga": 6,
+    "senhor-do-bonfim": 1,
+    "valenca": 2
+   }
+  },
+  {
+   "mes": "2015-04",
+   "arquivo": "noticias/2015/2015-04.json",
+   "total": 19,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 7,
+    "governador-mangabeira": 2,
+    "itapetinga": 4,
+    "senhor-do-bonfim": 5,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2015-03",
+   "arquivo": "noticias/2015/2015-03.json",
+   "total": 27,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 15,
+    "governador-mangabeira": 4,
+    "itapetinga": 4,
+    "senhor-do-bonfim": 3,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2015-02",
+   "arquivo": "noticias/2015/2015-02.json",
+   "total": 25,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 4,
+    "itapetinga": 8,
+    "senhor-do-bonfim": 4,
+    "valenca": 5
+   }
+  },
+  {
+   "mes": "2015-01",
+   "arquivo": "noticias/2015/2015-01.json",
+   "total": 14,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 2,
+    "governador-mangabeira": 8,
+    "itapetinga": 1,
+    "senhor-do-bonfim": 3
+   }
+  },
+  {
+   "mes": "2014-12",
+   "arquivo": "noticias/2014/2014-12.json",
+   "total": 21,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 6,
+    "governador-mangabeira": 4,
+    "itapetinga": 7,
+    "senhor-do-bonfim": 4
+   }
+  },
+  {
+   "mes": "2014-11",
+   "arquivo": "noticias/2014/2014-11.json",
+   "total": 33,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 9,
+    "itapetinga": 8,
+    "senhor-do-bonfim": 7,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2014-10",
+   "arquivo": "noticias/2014/2014-10.json",
+   "total": 32,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 6,
+    "governador-mangabeira": 6,
+    "itapetinga": 11,
+    "senhor-do-bonfim": 4,
+    "valenca": 5
+   }
+  },
+  {
+   "mes": "2014-09",
+   "arquivo": "noticias/2014/2014-09.json",
+   "total": 31,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 9,
+    "governador-mangabeira": 8,
+    "itapetinga": 2,
+    "senhor-do-bonfim": 8,
+    "valenca": 4
+   }
+  },
+  {
+   "mes": "2014-08",
+   "arquivo": "noticias/2014/2014-08.json",
+   "total": 36,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 15,
+    "governador-mangabeira": 8,
+    "itapetinga": 4,
+    "senhor-do-bonfim": 8,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2014-07",
+   "arquivo": "noticias/2014/2014-07.json",
+   "total": 22,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 9,
+    "governador-mangabeira": 7,
+    "itapetinga": 2,
+    "senhor-do-bonfim": 2,
+    "valenca": 2
+   }
+  },
+  {
+   "mes": "2014-06",
+   "arquivo": "noticias/2014/2014-06.json",
+   "total": 10,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 2
+   }
+  },
+  {
+   "mes": "2014-05",
+   "arquivo": "noticias/2014/2014-05.json",
+   "total": 14,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 7,
+    "governador-mangabeira": 2,
+    "itapetinga": 1,
+    "senhor-do-bonfim": 4
+   }
+  },
+  {
+   "mes": "2014-04",
+   "arquivo": "noticias/2014/2014-04.json",
+   "total": 32,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 6,
+    "governador-mangabeira": 11,
+    "itapetinga": 8,
+    "senhor-do-bonfim": 7
+   }
+  },
+  {
+   "mes": "2014-03",
+   "arquivo": "noticias/2014/2014-03.json",
+   "total": 34,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 18,
+    "governador-mangabeira": 8,
+    "itapetinga": 4,
+    "senhor-do-bonfim": 4
+   }
+  },
+  {
+   "mes": "2014-02",
+   "arquivo": "noticias/2014/2014-02.json",
+   "total": 36,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 12,
+    "governador-mangabeira": 5,
+    "itapetinga": 3,
+    "senhor-do-bonfim": 15,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2014-01",
+   "arquivo": "noticias/2014/2014-01.json",
+   "total": 22,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 10,
+    "governador-mangabeira": 7,
+    "itapetinga": 1,
+    "senhor-do-bonfim": 4
+   }
+  },
+  {
+   "mes": "2013-12",
+   "arquivo": "noticias/2013/2013-12.json",
+   "total": 23,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 3,
+    "governador-mangabeira": 4,
+    "itapetinga": 3,
+    "senhor-do-bonfim": 12,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2013-11",
+   "arquivo": "noticias/2013/2013-11.json",
+   "total": 35,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 5,
+    "governador-mangabeira": 15,
+    "itapetinga": 4,
+    "senhor-do-bonfim": 9,
+    "valenca": 2
+   }
+  },
+  {
+   "mes": "2013-10",
+   "arquivo": "noticias/2013/2013-10.json",
+   "total": 31,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 12,
+    "itapetinga": 3,
+    "senhor-do-bonfim": 7,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2013-09",
+   "arquivo": "noticias/2013/2013-09.json",
+   "total": 54,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 8,
+    "governador-mangabeira": 14,
+    "itapetinga": 12,
+    "senhor-do-bonfim": 20
+   }
+  },
+  {
+   "mes": "2013-08",
+   "arquivo": "noticias/2013/2013-08.json",
+   "total": 37,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 17,
+    "governador-mangabeira": 6,
+    "itapetinga": 3,
+    "senhor-do-bonfim": 11
+   }
+  },
+  {
+   "mes": "2013-07",
+   "arquivo": "noticias/2013/2013-07.json",
+   "total": 35,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 9,
+    "governador-mangabeira": 5,
+    "itapetinga": 8,
+    "senhor-do-bonfim": 13
+   }
+  },
+  {
+   "mes": "2013-06",
+   "arquivo": "noticias/2013/2013-06.json",
+   "total": 26,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 11,
+    "governador-mangabeira": 8,
+    "itapetinga": 2,
+    "senhor-do-bonfim": 5
+   }
+  },
+  {
+   "mes": "2013-05",
+   "arquivo": "noticias/2013/2013-05.json",
+   "total": 18,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 2,
+    "governador-mangabeira": 10,
+    "itapetinga": 3,
+    "senhor-do-bonfim": 3
+   }
+  },
+  {
+   "mes": "2013-04",
+   "arquivo": "noticias/2013/2013-04.json",
+   "total": 30,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 6,
+    "governador-mangabeira": 3,
+    "itapetinga": 2,
+    "senhor-do-bonfim": 19
+   }
+  },
+  {
+   "mes": "2013-03",
+   "arquivo": "noticias/2013/2013-03.json",
+   "total": 31,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 3,
+    "governador-mangabeira": 5,
+    "itapetinga": 9,
+    "senhor-do-bonfim": 14
+   }
+  },
+  {
+   "mes": "2013-02",
+   "arquivo": "noticias/2013/2013-02.json",
+   "total": 17,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 4,
+    "governador-mangabeira": 5,
+    "itapetinga": 5,
+    "senhor-do-bonfim": 3
+   }
+  },
+  {
+   "mes": "2013-01",
+   "arquivo": "noticias/2013/2013-01.json",
+   "total": 33,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 9,
+    "governador-mangabeira": 2,
+    "itapetinga": 9,
+    "senhor-do-bonfim": 10,
+    "valenca": 3
+   }
+  },
+  {
+   "mes": "2012-12",
+   "arquivo": "noticias/2012/2012-12.json",
+   "total": 12,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 2,
+    "governador-mangabeira": 7,
+    "itapetinga": 1,
+    "senhor-do-bonfim": 2
+   }
+  },
+  {
+   "mes": "2012-11",
+   "arquivo": "noticias/2012/2012-11.json",
+   "total": 31,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 7,
+    "governador-mangabeira": 3,
+    "itapetinga": 9,
+    "senhor-do-bonfim": 12
+   }
+  },
+  {
+   "mes": "2012-10",
+   "arquivo": "noticias/2012/2012-10.json",
+   "total": 46,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 11,
+    "governador-mangabeira": 5,
+    "itapetinga": 8,
+    "senhor-do-bonfim": 17,
+    "valenca": 5
+   }
+  },
+  {
+   "mes": "2012-09",
+   "arquivo": "noticias/2012/2012-09.json",
+   "total": 35,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 1,
+    "itapetinga": 9,
+    "santa-ines": 1,
+    "senhor-do-bonfim": 12,
+    "valenca": 12
+   }
+  },
+  {
+   "mes": "2012-08",
+   "arquivo": "noticias/2012/2012-08.json",
+   "total": 17,
+   "por_unidade": {
+    "itapetinga": 3,
+    "senhor-do-bonfim": 10,
+    "valenca": 4
+   }
+  },
+  {
+   "mes": "2012-07",
+   "arquivo": "noticias/2012/2012-07.json",
+   "total": 17,
+   "por_unidade": {
+    "itapetinga": 2,
+    "senhor-do-bonfim": 9,
+    "valenca": 6
+   }
+  },
+  {
+   "mes": "2012-06",
+   "arquivo": "noticias/2012/2012-06.json",
+   "total": 21,
+   "por_unidade": {
+    "itapetinga": 7,
+    "senhor-do-bonfim": 10,
+    "valenca": 4
+   }
+  },
+  {
+   "mes": "2012-05",
+   "arquivo": "noticias/2012/2012-05.json",
+   "total": 41,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 3,
+    "itapetinga": 4,
+    "senhor-do-bonfim": 13,
+    "valenca": 21
+   }
+  },
+  {
+   "mes": "2012-04",
+   "arquivo": "noticias/2012/2012-04.json",
+   "total": 26,
+   "por_unidade": {
+    "senhor-do-bonfim": 12,
+    "valenca": 14
+   }
+  },
+  {
+   "mes": "2012-03",
+   "arquivo": "noticias/2012/2012-03.json",
+   "total": 45,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 2,
+    "itapetinga": 3,
+    "senhor-do-bonfim": 21,
+    "valenca": 19
+   }
+  },
+  {
+   "mes": "2012-02",
+   "arquivo": "noticias/2012/2012-02.json",
+   "total": 30,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 1,
+    "itapetinga": 1,
+    "senhor-do-bonfim": 16,
+    "valenca": 12
+   }
+  },
+  {
+   "mes": "2012-01",
+   "arquivo": "noticias/2012/2012-01.json",
+   "total": 31,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 1,
+    "senhor-do-bonfim": 11,
+    "valenca": 19
+   }
+  },
+  {
+   "mes": "2011-12",
+   "arquivo": "noticias/2011/2011-12.json",
+   "total": 30,
+   "por_unidade": {
+    "senhor-do-bonfim": 14,
+    "valenca": 16
+   }
+  },
+  {
+   "mes": "2011-11",
+   "arquivo": "noticias/2011/2011-11.json",
+   "total": 39,
+   "por_unidade": {
+    "itapetinga": 2,
+    "senhor-do-bonfim": 11,
+    "valenca": 26
+   }
+  },
+  {
+   "mes": "2011-10",
+   "arquivo": "noticias/2011/2011-10.json",
+   "total": 46,
+   "por_unidade": {
+    "senhor-do-bonfim": 11,
+    "valenca": 35
+   }
+  },
+  {
+   "mes": "2011-09",
+   "arquivo": "noticias/2011/2011-09.json",
+   "total": 11,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 1,
+    "senhor-do-bonfim": 3,
+    "valenca": 7
+   }
+  },
+  {
+   "mes": "2011-08",
+   "arquivo": "noticias/2011/2011-08.json",
+   "total": 7,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 3,
+    "senhor-do-bonfim": 3,
+    "valenca": 1
+   }
+  },
+  {
+   "mes": "2011-05",
+   "arquivo": "noticias/2011/2011-05.json",
+   "total": 9,
+   "por_unidade": {
+    "bom-jesus-da-lapa": 3,
+    "itapetinga": 3,
+    "senhor-do-bonfim": 3
+   }
+  },
+  {
+   "mes": "2010-05",
+   "arquivo": "noticias/2010/2010-05.json",
+   "total": 7,
+   "por_unidade": {
+    "senhor-do-bonfim": 7
+   }
+  }
+ ]
+}

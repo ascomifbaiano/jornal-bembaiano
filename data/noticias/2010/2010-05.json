@@ -1,0 +1,93 @@
+[
+ {
+  "id": "senhor-do-bonfim-6726",
+  "unidade": "senhor-do-bonfim",
+  "titulo": "Equipe",
+  "link": "https://www.ifbaiano.edu.br/unidades/bonfim/2010/05/05/equipe/",
+  "data": "2010-05-05T10:45:25",
+  "modificado": "2017-06-05T16:31:23",
+  "resumo": "Ricardo Santos do Carmo Reis Bibliotecário E-mail: ricardo.reis@bonfim.ifbaiano.edu.br Maria de Fátima Lima Bibliotecária E-mail: maria.lima@bonfim.ifbaiano.edu.br Glaucia Pinheiro Silva Santana Auxiliar de Biblioteca E-mail…",
+  "imagem": "",
+  "leitura_min": 1,
+  "assinatura": "d130f4a3bfd24fdf",
+  "replica_de": null
+ },
+ {
+  "id": "senhor-do-bonfim-6723",
+  "unidade": "senhor-do-bonfim",
+  "titulo": "Regulamento da Biblioteca",
+  "link": "https://www.ifbaiano.edu.br/unidades/bonfim/2010/05/05/regulamento-da-biblioteca/",
+  "data": "2010-05-05T10:43:32",
+  "modificado": "2016-05-05T10:44:27",
+  "resumo": "Regimento Geral",
+  "imagem": "",
+  "leitura_min": 1,
+  "assinatura": "fb04027740c404c7",
+  "replica_de": null
+ },
+ {
+  "id": "senhor-do-bonfim-6718",
+  "unidade": "senhor-do-bonfim",
+  "titulo": "Instrumento de Avaliação dos Cursos de Graduação",
+  "link": "https://www.ifbaiano.edu.br/unidades/bonfim/2010/05/05/instrumento-de-avaliacao-dos-cursos-de-graduacao/",
+  "data": "2010-05-05T10:37:06",
+  "modificado": "2016-05-05T10:41:51",
+  "resumo": "Licenciatura em Ciências Agrárias Licenciatura em Ciências da Computação",
+  "imagem": "",
+  "leitura_min": 1,
+  "assinatura": "a61e6f59ee99ed08",
+  "replica_de": null
+ },
+ {
+  "id": "senhor-do-bonfim-6715",
+  "unidade": "senhor-do-bonfim",
+  "titulo": "Revistas Eletrônicas",
+  "link": "https://www.ifbaiano.edu.br/unidades/bonfim/2010/05/05/revistas-eletronicas/",
+  "data": "2010-05-05T10:35:39",
+  "modificado": "2016-05-10T11:48:20",
+  "resumo": "PANGEA CIENTÍFICA http://pangeiacientifica.ifbaiano.edu.br/ É um periódico semestral do Instituto Federal de Educação, Ciência e Tecnologia Baiano (IF-BAIANO) que publica Artigos Científicos, Notas Científicas e Artigos de Revisão…",
+  "imagem": "",
+  "leitura_min": 1,
+  "assinatura": "087c4168f548eaf1",
+  "replica_de": null
+ },
+ {
+  "id": "senhor-do-bonfim-6712",
+  "unidade": "senhor-do-bonfim",
+  "titulo": "Acesso às Bases de Dados",
+  "link": "https://www.ifbaiano.edu.br/unidades/bonfim/2010/05/05/acesso-as-bases-de-dados/",
+  "data": "2010-05-05T10:34:19",
+  "modificado": "2016-05-10T11:46:56",
+  "resumo": "GERAIS http://bdtd.ibict.br http://www.brapci.ufpr.br http://www.doaj.org http://search.ndltd.org http://bvsalud.org http://periodicos.fiocruz.br http://www.scielo.org http://books.scielo.org/ http://www.sidra.ibge.gov.br…",
+  "imagem": "",
+  "leitura_min": 1,
+  "assinatura": "6412e440e3b11aa9",
+  "replica_de": null
+ },
+ {
+  "id": "senhor-do-bonfim-6709",
+  "unidade": "senhor-do-bonfim",
+  "titulo": "Serviços",
+  "link": "https://www.ifbaiano.edu.br/unidades/bonfim/2010/05/05/servicos/",
+  "data": "2010-05-05T10:32:13",
+  "modificado": "2016-05-10T11:45:32",
+  "resumo": "SERVIÇO DE REFERÊNCIA Consiste no auxílio à busca da informação pelo usuário e orientação quanto ao uso dos recursos informacionais e operacionais disponíveis na Biblioteca. – CONSULTA E PESQUISA NA INTERNET A Biblioteca disponibiliza…",
+  "imagem": "",
+  "leitura_min": 2,
+  "assinatura": "75d20bc66c615549",
+  "replica_de": null
+ },
+ {
+  "id": "senhor-do-bonfim-6706",
+  "unidade": "senhor-do-bonfim",
+  "titulo": "Consulta ao Acervo",
+  "link": "https://www.ifbaiano.edu.br/unidades/bonfim/2010/05/05/consulta-ao-acervo/",
+  "data": "2010-05-05T10:28:29",
+  "modificado": "2016-05-10T11:43:58",
+  "resumo": "http://pergamum.ifbaiano.edu.br/pergamum/biblioteca/index.php 1. Guia de Utilização do Pergamum 2. Guia de Utilização da Biblioteca",
+  "imagem": "",
+  "leitura_min": 1,
+  "assinatura": "8e27c640914055aa",
+  "replica_de": null
+ }
+]

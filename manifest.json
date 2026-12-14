@@ -4,8 +4,8 @@
   "description": "Agregador Oficial de Notícias do IF Baiano",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#F4F9F4",
-  "theme_color": "#3E9A2D",
+  "background_color": "#FAFAF7",
+  "theme_color": "#1B5A25",
   "icons": [
     {
       "src": "favicon-if-baiano.png",

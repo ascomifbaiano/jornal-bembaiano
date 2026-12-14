@@ -2,40 +2,54 @@ name: Atualizar Jornal Bem Baiano
 
 on:
   schedule:
-    # Executa a cada 12 horas (00:00 e 12:00 UTC)
-    - cron: '0 */12 * * *'
-  workflow_dispatch: # Permite rodar manualmente pelo painel do GitHub
+    # Meia-noite em Salvador (03:00 UTC). O indice.json muda a cada rodada,
+    # o que gera um commit diário e impede o GitHub de desligar o agendamento.
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'incremental (só o novo) ou completo (refaz o histórico)'
+        type: choice
+        options: [incremental, completo]
+        default: incremental
+
+concurrency:
+  group: coleta-jornal
+  cancel-in-progress: false
 
 jobs:
-  coletar_noticias:
+  coletar:
     runs-on: ubuntu-latest
-    
+    timeout-minutes: 30
     permissions:
-      contents: write # Permissão necessária para fazer commit dos dados
+      contents: write
 
     steps:
-      - name: Checkout do Repositório
-        uses: actions/checkout@v3
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
 
-      - name: Configurar Python 3
-        uses: actions/setup-python@v4
+      - name: Configurar Python
+        uses: actions/setup-python@v5
         with:
-          python-version: '3.10'
+          python-version: '3.12'
 
-      - name: Instalar Dependências
-        run: |
-          python -m pip install --upgrade pip
-          pip install requests pandas urllib3
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
 
-      - name: Rodar Motor de Coleta
-        run: |
-          python coletor_bem_baiano.py
+      - name: Coletar matérias
+        env:
+          # Opcional: só é usada se o portal bloquear o acesso direto.
+          SCRAPER_API_KEY: ${{ secrets.SCRAPER_API_KEY }}
+        run: python coletor_bem_baiano.py --modo "${{ inputs.modo || 'incremental' }}"
 
-      - name: Commit e Push dos Novos Dados
+      - name: Gravar os dados no repositório
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/historico_noticias.csv
-          # Faz commit apenas se houver mudanças no CSV
-          git commit -m "🤖 auto: atualização do histórico de notícias (12h)" || echo "Sem novas matérias para commitar."
-          git push origin main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "Sem alterações nos dados."
+            exit 0
+          fi
+          git commit -m "dados: coleta ${{ inputs.modo || 'incremental' }} de $(TZ=America/Bahia date +%d/%m/%Y)"
+          git push

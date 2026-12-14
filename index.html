@@ -1,184 +1,143 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jornal Bem Baiano">
-    <title>Jornal Bem Baiano | IF Baiano</title>
-    <link rel="canonical" href="https://ascomifbaiano.github.io/jornal-bembaiano/">
-    
-    <!-- Favicon Oficial IF Baiano -->
-    <link rel="icon" type="image/x-icon" href="favicon-if-baiano.ico">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-if-baiano.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon-if-baiano.png">
-    <link rel="apple-touch-icon" href="favicon-if-baiano.png">
-    <meta property="og:image" content="favicon-if-baiano.png">
-    
-    <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#3E9A2D">
-
-    <!-- Fonts: Merriweather (Editorial) + Outfit (Modern UI) -->
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jornal Bem Baiano | IF Baiano</title>
+<meta name="description" content="As notícias dos portais do IF Baiano reunidas em um só lugar.">
+<link rel="icon" type="image/x-icon" href="favicon-if-baiano.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-if-baiano.png">
+<link rel="apple-touch-icon" href="favicon-if-baiano.png">
+<meta property="og:image" content="favicon-if-baiano.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1B5A25">
+<link rel="canonical" href="https://ascomifbaiano.github.io/jornal-bembaiano/">
+<link rel="stylesheet" href="https://cdngovbr-ds.estaleiro.serpro.gov.br/design-system/fonts/rawline/css/rawline.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- IF Baiano Loader -->
-    <div id="if-loader" class="loader-overlay" aria-hidden="true">
-        <div class="if-blocks">
-            <div class="if-bar if-bar-1"></div>
-            <div class="if-bar if-bar-2"></div>
-            <div class="if-bar if-bar-3"></div>
-            <div class="if-circle"></div>
-        </div>
-        <p style="margin-top:20px; font-weight:bold; font-size:14px; text-transform:uppercase; letter-spacing:2px; color:var(--color-brand-green);">Carregando Edição...</p>
-    </div>
+<div id="barra-brasil">
+<ul id="menu-barra-brasil">
+<li><a href="https://www.gov.br/pt-br">Brasil</a></li>
+<li><a href="https://www.gov.br/acessoainformacao/pt-br">Acesso à informação</a></li>
+</ul>
+</div>
+<div class="faixa-acesso">
+<div class="container">
+<ul class="atalhos-lista" aria-label="Atalhos de teclado">
+<li><a href="#conteudo" accesskey="1">Ir para o conteúdo <kbd>1</kbd></a></li>
+<li><a href="#abas" accesskey="2">Ir para o menu <kbd>2</kbd></a></li>
+<li><a href="#search-input" accesskey="3">Ir para a busca <kbd>3</kbd></a></li>
+<li><a href="#rodape" accesskey="4">Ir para o rodapé <kbd>4</kbd></a></li>
+</ul>
+<div class="acc-group" role="group" aria-label="Acessibilidade">
+<button id="btn-contraste" class="acc-btn" type="button" onclick="alternarContraste()">Alto contraste</button>
+<button class="acc-btn" type="button" onclick="ajustarFonte(-5)" aria-label="Diminuir fonte">A−</button>
+<button class="acc-btn" type="button" onclick="ajustarFonte(0)" aria-label="Fonte padrão">A</button>
+<button class="acc-btn" type="button" onclick="ajustarFonte(5)" aria-label="Aumentar fonte">A+</button>
+</div>
+</div>
+</div>
+<nav class="container trilha" aria-label="Você está aqui">
+<ol>
+<li><a href="https://www.gov.br/mec/pt-br">Ministério da Educação</a></li>
+<li><a href="https://ifbaiano.edu.br/portal/">IF Baiano</a></li>
+<li>Diretoria de Comunicação</li>
+<li aria-current="page">Jornal Bem Baiano</li>
+</ol>
+</nav>
+<header class="cabecalho">
+<div class="container">
+<div class="marca">
+<img src="marca-if-baiano-horizontal.png" alt="Instituto Federal Baiano" class="logo-cor">
+<img src="marca-if-baiano-horizontal-branca.png" alt="Instituto Federal Baiano" class="logo-branca">
+<div>
+<h1><a href="index.html">Jornal Bem Baiano</a></h1>
+<p>As publicações dos portais da Reitoria e dos campi em um só lugar. Cada matéria é lida no portal de origem.</p>
+</div>
+</div>
+<p class="estado-dados"><span id="current-date-str"></span></p>
+</div>
+</header>
+<nav class="container" aria-label="Portais e seções">
+<ul class="menu-portais">
+<li><a href="index.html">Capa</a></li>
+<li><a href="https://ifbaiano.edu.br/portal/" target="_blank" rel="noopener">Portal IF Baiano</a></li>
+<li><a href="https://ingresso.ifbaiano.edu.br/portal/" target="_blank" rel="noopener">Portal de Ingresso</a></li>
+<li><a href="https://suap.ifbaiano.edu.br/" target="_blank" rel="noopener">SUAP</a></li>
+<li><a href="contato.html">Contato</a></li>
+</ul>
+</nav>
+<main id="conteudo" class="container conteudo" tabindex="-1">
+<section class="plantao" aria-labelledby="titulo-plantao">
+<h2 id="titulo-plantao">Plantão</h2>
+<ul id="breaking-news-ticker"><li>Carregando as últimas publicações</li></ul>
+</section>
 
-    <!-- Barra Superior de Utilidades e Portais Oficiais -->
-    <div class="top-bar" aria-label="Barra Institucional e Acessibilidade">
-        <div class="top-bar-container">
-            <div class="top-date-info">
-                <span id="current-date-str">📅 Carregando data...</span>
-                <span class="edition-badge">Edição Digital</span>
-            </div>
-            
-            <div class="official-portals-links">
-                <span class="portals-label">Portais Oficiais:</span>
-                <a href="https://ifbaiano.edu.br/portal/" target="_blank" rel="noopener" title="Portal Principal do IF Baiano">🌐 Portal IF Baiano</a>
-                <a href="https://ingresso.ifbaiano.edu.br/portal/" target="_blank" rel="noopener" class="highlight-portal" title="Portal de Ingresso e Seleções">🎓 Portal de Ingresso</a>
-                <a href="https://suap.ifbaiano.edu.br/" target="_blank" rel="noopener" title="Sistema Unificado de Administração Pública">📑 SUAP</a>
-            </div>
+<section id="hero-section" aria-label="Manchete"></section>
 
-            <div class="a11y-controls">
-                <button id="btn-contrast" title="Alternar Alto Contraste">◐ Contraste</button>
-                <button id="btn-font-increase" title="Aumentar Fonte">A+</button>
-                <button id="btn-font-decrease" title="Diminuir Fonte">A-</button>
-            </div>
-        </div>
-    </div>
+<nav id="abas" class="abas" aria-label="Editorias">
+<button type="button" class="tab-btn cat-link active" data-cat="todas" aria-pressed="true">Todas as matérias</button>
+<button type="button" class="tab-btn cat-link" data-cat="Editais e Seleções" aria-pressed="false">Editais e ingresso</button>
+<button type="button" class="tab-btn cat-link" data-cat="Eventos" aria-pressed="false">Eventos</button>
+<button type="button" class="tab-btn cat-link" data-cat="Resultados" aria-pressed="false">Resultados</button>
+</nav>
 
-    <!-- Header Masthead Jornalístico -->
-    <header class="newspaper-header">
-        <div class="header-container">
-            <div class="header-masthead">
-                <div class="brand-logo">
-                    <a href="./index.html"><img src="./marca-if-baiano-horizontal.png" alt="Logotipo Oficial IF Baiano"></a>
-                </div>
-                <div class="masthead-title-block">
-                    <h1 class="newspaper-title"><a href="./index.html">JORNAL BEM BAIANO</a></h1>
-                    <p class="newspaper-tagline"></p>
-                </div>
-            </div>
-            
-            <div class="hairline-divider"></div>
-            
-            <nav class="main-menu" aria-label="Menu de Navegação Principal">
-                <ul>
-                    <li><a href="./index.html" class="active">Página Inicial</a></li>
-                    <li><a href="#ultimas">Notícias da Rede</a></li>
-                    <li><a href="https://ingresso.ifbaiano.edu.br/portal/" target="_blank">Editais & Seleções</a></li>
-                    <li><a href="./contato.html">Contato & ASCOM</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+<section id="ultimas" class="news-section" aria-label="Notícias da rede">
+<div class="filtros">
+<div class="campo"><label for="search-input">Pesquisar</label><input type="search" id="search-input" placeholder="Título, palavra-chave ou cidade"></div>
+<div class="campo"><label for="campus-select">Unidade</label><select id="campus-select"><option value="todas">Toda a rede</option></select></div>
+<button type="button" id="btn-show-saved" class="btn" aria-pressed="false">Matérias salvas</button>
+</div>
+<p id="estado-lista" class="visually-hidden" role="status" aria-live="polite"></p>
+<div id="news-grid" class="grade-noticias"><p class="aviso-vazio">Carregando as matérias da rede</p></div>
+<div class="pagination-controls"><button type="button" id="btn-mais" class="btn" hidden>Carregar mais matérias</button></div>
+</section>
+</main>
 
-    <!-- Plantão de Notícias (Ticker de Útimas Horas) -->
-    <div class="breaking-news-bar" aria-label="Plantão de Notícias">
-        <div class="breaking-container">
-            <span class="breaking-badge">⚡ PLANTÃO IF BAIANO</span>
-            <div class="ticker-content" id="breaking-news-ticker">
-                <span>Carregando as últimas atualizações da Rede Federal...</span>
-            </div>
-        </div>
-    </div>
-
-    <main id="main-content">
-        <!-- Manchete de Capa / Destaque Principal -->
-        <section id="hero-section" class="hero-section" aria-label="Manchete Principal de Capa"></section>
-
-        <!-- Menu Rápido de Categorias (Estilo Abas Jornalísticas) -->
-        <nav class="category-nav" aria-label="Filtro Rápido de Seções">
-            <a class="cat-link active" data-cat="todas">📰 Todas as Matérias</a>
-            <a class="cat-link" data-cat="Editais e Seleções">🎓 Editais & Ingresso</a>
-            <a class="cat-link" data-cat="Eventos">📅 Eventos</a>
-            <a class="cat-link" data-cat="Resultados">🏆 Resultados</a>
-        </nav>
-
-        <!-- Filtros Secundários e Grid Principal -->
-        <section id="ultimas" class="news-section" aria-label="Feed de Notícias">
-            <div class="filters-bar">
-                <div class="search-box">
-                    <input type="search" id="search-input" placeholder="🔍 Pesquisar por título, palavra-chave, cidade..." aria-label="Pesquisar notícias">
-                </div>
-                <div class="filters-group">
-                    <select id="campus-select" aria-label="Filtrar por Campus do IF Baiano">
-                        <option value="todos">🏛️ Toda a Rede (14 Campi + Reitoria)</option>
-                        <!-- Populado dinamicamente pelo app.js -->
-                    </select>
-                    <button id="btn-show-saved" class="btn-secondary" title="Ver notícias salvas/favoritas">🔖 Salvas</button>
-                </div>
-            </div>
-            
-            <div id="news-grid" class="news-grid"></div>
-            <div id="pagination-controls" class="pagination-controls"></div>
-        </section>
-    </main>
-
-    <!-- Rodapé Institucional Ampliado -->
-    <footer class="site-footer">
-        <div class="footer-container">
-            <div class="footer-col brand-col">
-                <img src="./marca-if-baiano-horizontal.png" alt="Logotipo IF Baiano Branca" class="footer-logo">
-                <p class="footer-desc">Jornal Bem Baiano — Veículo de comunicação e integração jornalística da comunidade acadêmica do Instituto Federal de Educação, Ciência e Tecnologia Baiano.</p>
-            </div>
-            
-            <div class="footer-col links-col">
-                <h4>Portais Oficiais</h4>
-                <ul>
-                    <li><a href="https://ifbaiano.edu.br/portal/" target="_blank" rel="noopener">Portal Institucional Reitoria</a></li>
-                    <li><a href="https://ingresso.ifbaiano.edu.br/portal/" target="_blank" rel="noopener">Portal de Ingresso de Estudantes</a></li>
-                    <li><a href="https://suap.ifbaiano.edu.br/" target="_blank" rel="noopener">SUAP - Sistema Unificado</a></li>
-                    <li><a href="https://ifbaiano.edu.br/portal/concursos/" target="_blank" rel="noopener">Concursos & Seleções</a></li>
-                </ul>
-            </div>
-
-            <div class="footer-col social-col">
-                <h4>Comunicação Social (ASCOM)</h4>
-                <div class="social-links">
-                    <a href="https://instagram.com/ifbaiano" target="_blank" rel="noopener" class="social-icon">
-                        <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-                        Instagram @ifbaiano
-                    </a>
-                    <a href="https://www.youtube.com/@TVBemBaiano" target="_blank" rel="noopener" class="social-icon">
-                        <svg viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
-                        TV Bem Baiano
-                    </a>
-                </div>
-            </div>
-        </div>
-        
-        <div class="footer-bottom">
-            <p>&copy; 2026 Instituto Federal de Educação, Ciência e Tecnologia Baiano. Todos os direitos reservados.</p>
-            <div class="footer-legal">
-                <a href="./politica-privacidade.html">Política de Privacidade</a> | 
-                <a href="./termos.html">Termos de Uso</a>
-            </div>
-        </div>
-    </footer>
-
-    <!-- LGPD Banner -->
-    <div id="cookie-banner" class="cookie-banner" hidden>
-        <div class="cookie-content">
-            <p><strong>Aviso de Privacidade e Cookies:</strong> O IF Baiano respeita a LGPD. Usamos cookies funcionais no seu próprio navegador apenas para salvar suas preferências (como o modo de alto contraste), sem rastreamento de dados pessoais. <a href="./politica-privacidade.html">Saiba mais em nossa Política de Privacidade</a>.</p>
-            <button id="btn-accept-cookies" class="btn-primary">Concordar e Fechar</button>
-        </div>
-    </div>
-
-    <script src="./app.js"></script>
-    <script>
-        if ('serviceWorker' in navigator) {
-            navigator.serviceWorker.register('sw.js').catch(err => console.log('SW Fail:', err));
-        }
-    </script>
+<div id="cookie-banner" class="cookie-banner" hidden>
+<div class="container">
+<p><strong>Privacidade:</strong> o jornal guarda no seu navegador apenas as preferências de exibição e as matérias salvas, sem rastrear dados pessoais. <a href="politica-privacidade.html">Política de privacidade</a>.</p>
+<button type="button" id="btn-accept-cookies" class="btn btn-primary">Concordar e fechar</button>
+</div>
+</div>
+<footer id="rodape" class="rodape">
+<div class="container">
+<div>
+<img src="marca-if-baiano-horizontal-branca.png" alt="Instituto Federal Baiano">
+<p>Diretoria de Comunicação do Instituto Federal Baiano, Ministério da Educação</p>
+</div>
+<div>
+<h2>Contato de imprensa</h2>
+<ul>
+<li><a href="https://instagram.com/ifbaiano" target="_blank" rel="noopener">Instagram do IF Baiano</a></li>
+<li><a href="https://www.youtube.com/@TVBemBaiano" target="_blank" rel="noopener">TV Bem Baiano</a></li>
+</ul>
+<p><a href="mailto:imprensa@ifbaiano.edu.br">imprensa@ifbaiano.edu.br</a></p>
+</div>
+<div>
+<h2>Serviços</h2>
+<ul>
+<li><a href="politica-privacidade.html">Política de privacidade do jornal</a></li>
+<li><a href="termos.html">Termos de uso</a></li>
+<li><a href="https://falabr.cgu.gov.br/" target="_blank" rel="noopener">Fala.BR, ouvidoria</a></li>
+<li><a href="https://ifbaiano.edu.br/portal/ouvidoria/" target="_blank" rel="noopener">Ouvidoria do IF Baiano</a></li>
+<li><a href="https://ifbaiano.edu.br/portal/acesso-a-informacao/" target="_blank" rel="noopener">Acesso à informação</a></li>
+<li><a href="https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca" target="_blank" rel="noopener">Privacidade e proteção de dados</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<script src="app.js"></script>
+<script src="acesso-ifbaiano.js"></script>
+<script src="https://barra.brasil.gov.br/barra_2.0.js" defer></script>
+<script>
+if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('sw.js').catch(err => console.warn('Service worker:', err));
+}
+</script>
 </body>
 </html>

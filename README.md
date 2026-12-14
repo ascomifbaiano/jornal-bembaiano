@@ -23,6 +23,19 @@ O projeto é construído focado em máxima performance e pureza de código (Vani
 
 ## 📜 Log de Atualizações (Changelog)
 
+### [14/12/2026] - Motor novo e histórico completo
+*   **Alterado**: `coletor_bem_baiano.py` reescrito sem pandas. Modo `--modo completo` (histórico inteiro de cada unidade, da matéria mais antiga à mais recente) e `--modo incremental` (publicado ou alterado desde a última coleta, com 2 dias de folga). `--dry-run` coleta sem gravar.
+*   **Adicionado**: base em JSON dividida por mês (`data/noticias/AAAA/AAAA-MM.json`), com `data/indice.json` (meses, totais por unidade, marcas) e `data/recentes.json` (300 mais recentes). Base inicial com 8.601 matérias de 15 unidades.
+*   **Adicionado**: imagem destacada de cada matéria (tamanho `medium_large`); sem ela, o site usa a marca da unidade, baixada da sala de imprensa para `assets/marcas/` (60 arquivos).
+*   **Adicionado**: marcação de réplicas (`replica_de`): matéria de unidade que repete uma da Reitoria, por semelhança de título e de texto e proximidade de data. 188 réplicas na base inicial.
+*   **Corrigido**: endereço do portal de Xique-Xique (`/xique-xique`).
+*   **Alterado**: workflow roda todo dia à meia-noite de Salvador, grava toda a pasta `data/` e aceita rodada manual completa. `SCRAPER_API_KEY` é opcional e só é usada se o portal bloquear o acesso direto.
+*   **Alterado**: front no sistema visual IF Baiano (redesenho de 04/12/2026: tokens, Rawline e Open Sans, camada Gov.br) e `app.js` reescrito para ler `indice.json`, `recentes.json` e os meses sob demanda (botão "Carregar mais matérias").
+*   **Adicionado**: o jornal é um índice. Cada matéria mostra título, resumo e imagem e leva ao portal de origem com "Leia a matéria completa no portal do Campus ..."; o texto completo não é copiado. Réplicas da Reitoria aparecem uma vez, com "Também publicada por".
+*   **Adicionado**: sem imagem destacada, ou se ela falhar, entra a marca horizontal da unidade: colorida no fundo claro (texto 17,1:1, símbolo 3,7:1) e branca no alto contraste (17,4:1).
+*   **Acessibilidade**: aviso de "abre em nova aba" nos links externos, estado da lista anunciado em região própria (a grade não é mais relida a cada tecla), estado de carregamento, busca com espera de 250 ms, filtros na URL, estilos de `:active` e `:disabled`, mensagem na página no lugar do `alert()`.
+*   **Observação**: os CSV antigos em `data/` não são mais lidos e podem ser removidos num próximo commit.
+
 ### [23/07/2026] - Lançamento da Arquitetura Base 
 *   **Adicionado**: Implementação do script robô coletor de dados (`coletor_bem_baiano.py`) integrado ao endpoint `_embed` da API do WordPress Institucional para capturar miniaturas, datas, resumos e links dos 15 campi do IF Baiano (6.585 matérias).
 *   **Adicionado**: Construção da interface *Vanilla* com `index.html`, `style.css` (Cores IF Baiano 2015 implementadas), `404.html` e motor lógico de carregamento assíncrono via `app.js`.

@@ -1,63 +1,106 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página não encontrada - Jornal Bem Baiano</title>
-    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./style.css">
-    <style>
-        .error-container {
-            text-align: center;
-            padding: 10rem 1rem;
-            max-width: 600px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        .error-container h1 {
-            font-size: 6rem;
-            color: var(--color-brand-green);
-            font-family: var(--font-editorial);
-            margin-bottom: 1rem;
-        }
-        .error-container h2 { font-size: 2rem; margin-bottom: 2rem; }
-        .error-container p { font-size: 1.1rem; color: var(--color-text-light); margin-bottom: 3rem; }
-        .btn-home {
-            display: inline-block; background-color: var(--color-brand-green); color: #fff;
-            padding: 1rem 2rem; border-radius: 4px; font-weight: 700; text-transform: uppercase;
-            transition: background-color 0.2s;
-        }
-        .btn-home:hover { background-color: #258034; color: #fff; }
-        
-        /* Centraliza a animação no meio da tela de erro também */
-        .if-blocks-404 {
-            display: flex; align-items: flex-end; gap: 5px; height: 50px; margin-bottom: 2rem;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Matéria não encontrada | Jornal Bem Baiano</title>
+<meta name="description" content="Página não encontrada no Jornal Bem Baiano.">
+<link rel="icon" type="image/x-icon" href="favicon-if-baiano.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-if-baiano.png">
+<link rel="apple-touch-icon" href="favicon-if-baiano.png">
+<meta property="og:image" content="favicon-if-baiano.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1B5A25">
+<link rel="stylesheet" href="https://cdngovbr-ds.estaleiro.serpro.gov.br/design-system/fonts/rawline/css/rawline.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="site-header">
-        <div class="header-container">
-            <div class="brand">
-                <a href="./index.html"><img src="./marca-if-baiano-horizontal.png" alt="IF Baiano Logo"></a>
-            </div>
-            <h1 class="site-title">Jornal Bem Baiano</h1>
-        </div>
-    </header>
+<div id="barra-brasil">
+<ul id="menu-barra-brasil">
+<li><a href="https://www.gov.br/pt-br">Brasil</a></li>
+<li><a href="https://www.gov.br/acessoainformacao/pt-br">Acesso à informação</a></li>
+</ul>
+</div>
+<div class="faixa-acesso">
+<div class="container">
+<ul class="atalhos-lista" aria-label="Atalhos de teclado">
+<li><a href="#conteudo" accesskey="1">Ir para o conteúdo <kbd>1</kbd></a></li>
+<li><a href="#rodape" accesskey="4">Ir para o rodapé <kbd>4</kbd></a></li>
+</ul>
+<div class="acc-group" role="group" aria-label="Acessibilidade">
+<button id="btn-contraste" class="acc-btn" type="button" onclick="alternarContraste()">Alto contraste</button>
+<button class="acc-btn" type="button" onclick="ajustarFonte(-5)" aria-label="Diminuir fonte">A−</button>
+<button class="acc-btn" type="button" onclick="ajustarFonte(0)" aria-label="Fonte padrão">A</button>
+<button class="acc-btn" type="button" onclick="ajustarFonte(5)" aria-label="Aumentar fonte">A+</button>
+</div>
+</div>
+</div>
+<nav class="container trilha" aria-label="Você está aqui">
+<ol>
+<li><a href="https://www.gov.br/mec/pt-br">Ministério da Educação</a></li>
+<li><a href="https://ifbaiano.edu.br/portal/">IF Baiano</a></li>
+<li>Diretoria de Comunicação</li>
+<li aria-current="page">Matéria não encontrada</li>
+</ol>
+</nav>
+<header class="cabecalho">
+<div class="container">
+<div class="marca">
+<img src="marca-if-baiano-horizontal.png" alt="Instituto Federal Baiano" class="logo-cor">
+<img src="marca-if-baiano-horizontal-branca.png" alt="Instituto Federal Baiano" class="logo-branca">
+<div>
+<p class="nome-jornal"><a href="index.html">Jornal Bem Baiano</a></p>
+<p>As notícias dos portais do IF Baiano em um só lugar</p>
+</div>
+</div>
+</div>
+</header>
+<nav class="container" aria-label="Portais e seções">
+<ul class="menu-portais">
+<li><a href="index.html">Capa</a></li>
+<li><a href="https://ifbaiano.edu.br/portal/" target="_blank" rel="noopener">Portal IF Baiano</a></li>
+<li><a href="https://ingresso.ifbaiano.edu.br/portal/" target="_blank" rel="noopener">Portal de Ingresso</a></li>
+<li><a href="https://suap.ifbaiano.edu.br/" target="_blank" rel="noopener">SUAP</a></li>
+<li><a href="contato.html">Contato</a></li>
+</ul>
+</nav>
+<main id="conteudo" class="container conteudo texto" tabindex="-1">
+<h1>Matéria não encontrada</h1>
+<p>O endereço acessado não existe ou foi movido.</p>
+<p><a href="index.html" class="btn btn-primary">Voltar para a capa</a></p>
 
-    <main class="error-container">
-        <div class="if-blocks-404">
-            <div class="if-bar if-bar-1"></div>
-            <div class="if-bar if-bar-2"></div>
-            <div class="if-bar if-bar-3"></div>
-            <div class="if-circle"></div>
-        </div>
-        <h1>404</h1>
-        <h2>Matéria não encontrada</h2>
-        <p>Parece que o link que você tentou acessar está quebrado ou foi movido. A redação principal tem muitas outras notícias para você.</p>
-        <a href="./index.html" class="btn-home">Voltar para a Capa</a>
-    </main>
+</main>
+<footer id="rodape" class="rodape">
+<div class="container">
+<div>
+<img src="marca-if-baiano-horizontal-branca.png" alt="Instituto Federal Baiano">
+<p>Diretoria de Comunicação do Instituto Federal Baiano, Ministério da Educação</p>
+</div>
+<div>
+<h2>Contato de imprensa</h2>
+<ul>
+<li><a href="https://instagram.com/ifbaiano" target="_blank" rel="noopener">Instagram do IF Baiano</a></li>
+<li><a href="https://www.youtube.com/@TVBemBaiano" target="_blank" rel="noopener">TV Bem Baiano</a></li>
+</ul>
+<p><a href="mailto:imprensa@ifbaiano.edu.br">imprensa@ifbaiano.edu.br</a></p>
+</div>
+<div>
+<h2>Serviços</h2>
+<ul>
+<li><a href="politica-privacidade.html">Política de privacidade do jornal</a></li>
+<li><a href="termos.html">Termos de uso</a></li>
+<li><a href="https://falabr.cgu.gov.br/" target="_blank" rel="noopener">Fala.BR, ouvidoria</a></li>
+<li><a href="https://ifbaiano.edu.br/portal/ouvidoria/" target="_blank" rel="noopener">Ouvidoria do IF Baiano</a></li>
+<li><a href="https://ifbaiano.edu.br/portal/acesso-a-informacao/" target="_blank" rel="noopener">Acesso à informação</a></li>
+<li><a href="https://www.gov.br/governodigital/pt-br/privacidade-e-seguranca" target="_blank" rel="noopener">Privacidade e proteção de dados</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<script src="acesso-ifbaiano.js"></script>
+<script src="https://barra.brasil.gov.br/barra_2.0.js" defer></script>
 </body>
 </html>
