@@ -2,9 +2,11 @@ name: Atualizar Jornal Bem Baiano
 
 on:
   schedule:
-    # Meia-noite em Salvador (03:00 UTC). O indice.json muda a cada rodada,
-    # o que gera um commit diário e impede o GitHub de desligar o agendamento.
-    - cron: '0 3 * * *'
+    # 00h17 e 06h47 em Salvador. O GitHub atrasa ou pula execuções agendadas,
+    # então a segunda cobre o dia se a primeira falhar. O indice.json muda a cada
+    # rodada, o que gera commit e impede o GitHub de desligar o agendamento.
+    - cron: '17 3 * * *'
+    - cron: '47 9 * * *'
   workflow_dispatch:
     inputs:
       modo:

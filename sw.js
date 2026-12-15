@@ -1,5 +1,5 @@
 /* Rede primeiro: a versão publicada sempre prevalece; o cache só atende quando não há conexão. */
-const CACHE_NAME = 'bem-baiano-v5';
+const CACHE_NAME = 'bem-baiano-v6';
 const ARQUIVOS = ['./', './index.html', './contato.html', './404.html', './style.css', './app.js',
   './chrome-ifbaiano.css', './tokens-ifbaiano.css', './base-ifbaiano.css', './acesso-ifbaiano.js',
   './marca-if-baiano-horizontal.png', './favicon-if-baiano.png'];

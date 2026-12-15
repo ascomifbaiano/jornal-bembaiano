@@ -9,11 +9,11 @@ O projeto é construído focado em máxima performance e pureza de código (Vani
 *   **Design System**: Construído rigorosamente sobre o Manual da Marca do IF Baiano (2015), adotando o tom verde primário (`#2F9E41`) e vermelho secundário (`#CD191E`).
 *   **Acessibilidade (A11y)**: Menu de controle para alteração de tamanho de fonte e alternância para o modo Alto Contraste.
 *   **Segurança e Privacidade**: Banner integrado para consentimento de cookies em conformidade com a Lei Geral de Proteção de Dados Pessoais (LGPD).
-*   **Backend / Automação**: Um script em Python (`coletor_bem_baiano.py`) encarregado da varredura via API REST do WordPress para construir o JSON/CSV consolidado, executado em nuvem a cada 12 horas através do **GitHub Actions**.
+*   **Backend / Automação**: o script `coletor_bem_baiano.py` lê a API REST do WordPress de cada portal e grava os dados em JSON. Roda duas vezes por dia no **GitHub Actions** (00h17 e 06h47 em Salvador).
 
 ## 📁 Estrutura do Projeto
 - `index.html`: Página principal com o *grid* de notícias.
-- `app.js`: Motor de leitura assíncrona do CSV gerado e injeção dinâmica no DOM.
+- `app.js`: lê os arquivos JSON de `data/` e monta a página.
 - `style.css`: Folhas de estilo da aplicação e controles do Design System e A11y.
 - `404.html`: Tratamento de rotas cegas.
 - `coletor_bem_baiano.py`: Motor de varredura Python (Scraper de APIs).
@@ -22,6 +22,12 @@ O projeto é construído focado em máxima performance e pureza de código (Vani
 ---
 
 ## 📜 Log de Atualizações (Changelog)
+
+### [15/12/2026] - Agendamento em dobro e imagens que faltavam
+*   **Alterado**: a coleta roda às 00h17 e às 06h47 de Salvador. O GitHub atrasa ou pula execuções agendadas, e a segunda cobre o dia se a primeira falhar.
+*   **Corrigido**: quando a API do portal nega acesso à imagem destacada, o coletor lê a imagem na página da matéria. O problema atingia 42 matérias, 31 da Reitoria. As já gravadas são corrigidas com uma rodada manual no modo completo.
+*   **Alterado**: subtítulo do cabeçalho em todas as páginas: "O que acontece no IF Baiano, tudo num só lugar!"
+*   **Removido**: os CSV antigos (`data/campi/`, `data/geral_recentes.csv` e `data/historico_noticias.csv`), que o site não lia mais.
 
 ### [14/12/2026] - Motor novo e histórico completo
 *   **Alterado**: `coletor_bem_baiano.py` reescrito sem pandas. Modo `--modo completo` (histórico inteiro de cada unidade, da matéria mais antiga à mais recente) e `--modo incremental` (publicado ou alterado desde a última coleta, com 2 dias de folga). `--dry-run` coleta sem gravar.

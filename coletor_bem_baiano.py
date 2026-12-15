@@ -57,7 +57,7 @@ TIMEOUT_S = 40
 FOLGA_INCREMENTAL = timedelta(days=2)
 FUSO_BAHIA = timezone(timedelta(hours=-3))
 CABECALHOS = {"User-Agent": "JornalBemBaiano/2.0 (DICOM IF Baiano)"}
-CAMPOS_API = "id,date,modified,link,title,excerpt,content,_links,_embedded"
+CAMPOS_API = "id,date,modified,link,title,excerpt,content,featured_media,_links,_embedded"
 
 # Regra de réplica: a matéria da unidade repete uma da Reitoria publicada até
 # 15 dias antes (ou até 2 dias depois, quando a unidade publica primeiro).
@@ -159,6 +159,18 @@ class Acesso:
             raise ErroColeta(f"resposta inesperada em {url}")
         return dados
 
+    def obter_html(self, url: str) -> str:
+        """Página pública da matéria; texto vazio se não abrir, porque a imagem é opcional."""
+        try:
+            resposta = self.sessao.get(url, timeout=TIMEOUT_S)
+        except requests.RequestException as erro:
+            print(f"  página não lida: {url} ({type(erro).__name__})")
+            return ""
+        if resposta.status_code != 200:
+            print(f"  página não lida: {url} (HTTP {resposta.status_code})")
+            return ""
+        return resposta.text
+
     def _via_scraper(self, url: str) -> list[dict[str, Any]]:
         self.creditos_scraper += 1
         print(f"  reserva ScraperAPI acionada para {url}")
@@ -239,6 +251,17 @@ def imagem_destacada(item: dict[str, Any]) -> str:
     return midia.get("source_url") or ""
 
 
+def imagem_da_pagina(pagina: str) -> str:
+    """Imagem destacada exibida na página, para quando a API nega acesso à mídia."""
+    for tag in re.findall(r"<img\b[^>]*>", pagina):
+        if "wp-post-image" not in tag:
+            continue
+        endereco = re.search(r'\ssrc="(https?://[^"]+)"', tag)
+        if endereco:
+            return html.unescape(endereco.group(1))
+    return ""
+
+
 def montar_materia(item: dict[str, Any], unidade: Unidade) -> dict[str, Any]:
     titulo = limpar_html(item.get("title", {}).get("rendered", ""))
     texto = limpar_html(item.get("content", {}).get("rendered", ""))
@@ -273,7 +296,11 @@ def coletar_unidade(acesso: Acesso, unidade: Unidade, desde: str | None) -> Iter
             parametros["modified_after"] = desde
         itens = acesso.obter_pagina(f"{unidade.base}/wp-json/wp/v2/posts?{urlencode(parametros)}")
         for item in itens:
-            yield montar_materia(item, unidade)
+            materia = montar_materia(item, unidade)
+            if not materia["imagem"] and item.get("featured_media"):
+                materia["imagem"] = imagem_da_pagina(acesso.obter_html(materia["link"]))
+                time.sleep(PAUSA_S)
+            yield materia
         if len(itens) < POR_PAGINA:
             return
         pagina += 1
@@ -424,7 +451,7 @@ def executar_coleta(modo: str, dry_run: bool) -> int:
             novas[unidade.slug] = len(base) - antes
             sem_imagem = sum(1 for m in lote if not m["imagem"])
             print(f"{unidade.nome:<22} {len(lote):>5} recebidas, {novas[unidade.slug]:>5} novas, "
-                  f"{sem_imagem:>4} sem imagem destacada")
+                  f"{sem_imagem:>4} sem imagem")
             time.sleep(PAUSA_S)
         creditos = acesso.creditos_scraper
 
