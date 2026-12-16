@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-16T11:35:14-03:00",
- "coleta_ate": "2026-12-16T11:34:43-03:00",
- "total": 8607,
+ "atualizado_em": "2026-12-16T16:40:22-03:00",
+ "coleta_ate": "2026-12-16T16:39:50-03:00",
+ "total": 8609,
  "unidades": [
   {
    "slug": "reitoria",
@@ -67,7 +67,7 @@
    "slug": "guanambi",
    "nome": "Guanambi",
    "portal": "https://www.ifbaiano.edu.br/unidades/guanambi",
-   "total": 30,
+   "total": 31,
    "marcas": {
     "horizontal": "assets/marcas/guanambi-horizontal.png",
     "horizontal_branca": "assets/marcas/guanambi-horizontal-branca.png",
@@ -103,7 +103,7 @@
    "slug": "santa-ines",
    "nome": "Santa Inês",
    "portal": "https://www.ifbaiano.edu.br/unidades/santaines",
-   "total": 108,
+   "total": 109,
    "marcas": {
     "horizontal": "assets/marcas/santa-ines-horizontal.png",
     "horizontal_branca": "assets/marcas/santa-ines-horizontal-branca.png",
@@ -188,16 +188,16 @@
   {
    "mes": "2026-12",
    "arquivo": "noticias/2026/2026-12.json",
-   "total": 52,
+   "total": 54,
    "por_unidade": {
     "alagoinhas": 1,
     "bom-jesus-da-lapa": 1,
     "governador-mangabeira": 1,
-    "guanambi": 3,
+    "guanambi": 4,
     "itaberaba": 1,
     "itapetinga": 2,
     "reitoria": 18,
-    "santa-ines": 16,
+    "santa-ines": 17,
     "senhor-do-bonfim": 3,
     "urucuca": 6
    }
