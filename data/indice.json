@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-15T12:10:17-03:00",
- "coleta_ate": "2026-12-15T12:04:35-03:00",
- "total": 8604,
+ "atualizado_em": "2026-12-16T11:35:14-03:00",
+ "coleta_ate": "2026-12-16T11:34:43-03:00",
+ "total": 8607,
  "unidades": [
   {
    "slug": "reitoria",
    "nome": "Reitoria",
    "portal": "https://ifbaiano.edu.br/portal",
-   "total": 1938,
+   "total": 1940,
    "marcas": {
     "horizontal": "assets/marcas/reitoria-horizontal.png",
     "horizontal_branca": "assets/marcas/reitoria-horizontal-branca.png",
@@ -91,7 +91,7 @@
    "slug": "itapetinga",
    "nome": "Itapetinga",
    "portal": "https://www.ifbaiano.edu.br/unidades/itapetinga",
-   "total": 811,
+   "total": 812,
    "marcas": {
     "horizontal": "assets/marcas/itapetinga-horizontal.png",
     "horizontal_branca": "assets/marcas/itapetinga-horizontal-branca.png",
@@ -188,15 +188,15 @@
   {
    "mes": "2026-12",
    "arquivo": "noticias/2026/2026-12.json",
-   "total": 49,
+   "total": 52,
    "por_unidade": {
     "alagoinhas": 1,
     "bom-jesus-da-lapa": 1,
     "governador-mangabeira": 1,
     "guanambi": 3,
     "itaberaba": 1,
-    "itapetinga": 1,
-    "reitoria": 16,
+    "itapetinga": 2,
+    "reitoria": 18,
     "santa-ines": 16,
     "senhor-do-bonfim": 3,
     "urucuca": 6
