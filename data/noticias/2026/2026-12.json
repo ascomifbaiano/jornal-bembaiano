@@ -1,5 +1,57 @@
 [
  {
+  "id": "santa-ines-29314",
+  "unidade": "santa-ines",
+  "titulo": "IF Baiano – Campus Santa Inês oferece vagas remanescentes para cursos técnicos integrados ao Ensino Médio",
+  "link": "https://www.ifbaiano.edu.br/unidades/santaines/if-baiano-campus-santa-ines-oferece-vagas-remanescentes-para-cursos-tecnicos-integrados-ao-ensino-medio/",
+  "data": "2026-12-17T10:09:52",
+  "modificado": "2026-12-17T10:09:53",
+  "resumo": "As inscrições começam no dia 14 de dezembro, serão realizadas presencialmente e a seleção ocorrerá por ordem de chegada.",
+  "imagem": "https://www.ifbaiano.edu.br/unidades/santaines/files/2026/07/6730-Copia-de-Card-SANTA-INES-INTEGRADO-Ingresso-2027-768x960.webp",
+  "leitura_min": 3,
+  "assinatura": "918f54a166950732",
+  "replica_de": null
+ },
+ {
+  "id": "santa-ines-29312",
+  "unidade": "santa-ines",
+  "titulo": "IF Baiano – Campus Santa Inês divulga primeira chamada para matrícula dos cursos técnicos integrados ao Ensino Médio 2027",
+  "link": "https://www.ifbaiano.edu.br/unidades/santaines/if-baiano-campus-santa-ines-divulga-primeira-chamada-para-matricula-dos-cursos-tecnicos-integrados-ao-ensino-medio-2027/",
+  "data": "2026-12-17T10:06:42",
+  "modificado": "2026-12-17T10:06:44",
+  "resumo": "Os candidatos convocados deverão realizar a matrícula no período de 14 a 22 de dezembro de 2026, observando as orientações específicas para cada grupo.",
+  "imagem": "https://www.ifbaiano.edu.br/unidades/santaines/files/2026/07/6730-Copia-de-Card-SANTA-INES-INTEGRADO-Ingresso-2027-768x960.webp",
+  "leitura_min": 2,
+  "assinatura": "238d44010e20195c",
+  "replica_de": null
+ },
+ {
+  "id": "santa-ines-29347",
+  "unidade": "santa-ines",
+  "titulo": "IF Baiano – Campus Santa Inês divulga edital de matrícula, primeira chamada e lista de espera dos cursos técnicos EaD 2027",
+  "link": "https://www.ifbaiano.edu.br/unidades/santaines/if-baiano-campus-santa-ines-divulga-edital-de-matricula-para-os-cursos-tecnicos-subsequentes-a-distancia-2027/",
+  "data": "2026-12-17T09:17:06",
+  "modificado": "2026-12-17T09:17:08",
+  "resumo": "As matrículas dos candidatos convocados na primeira chamada serão realizadas de 4 a 8 de janeiro de 2027.",
+  "imagem": "https://www.ifbaiano.edu.br/unidades/santaines/files/2025/09/5560-imagem-destacada-ingresso-de-estudantes-2026.webp",
+  "leitura_min": 2,
+  "assinatura": "aacd287147b52506",
+  "replica_de": null
+ },
+ {
+  "id": "santa-ines-29406",
+  "unidade": "santa-ines",
+  "titulo": "Campus Santa Inês oferta 162 vagas remanescentes em cursos integrados e subsequentes para 2027",
+  "link": "https://www.ifbaiano.edu.br/unidades/santaines/campus-santa-ines-oferta-162-vagas-remanescentes-em-cursos-integrados-e-subsequentes-para-2027/",
+  "data": "2026-12-17T09:16:10",
+  "modificado": "2026-12-17T09:16:12",
+  "resumo": "A seleção reúne cursos em áreas como Agropecuária, Alimentos, Informática, Secretaria Escolar, Multimeios Didáticos e Vendas; inscrições para cursos subsequentes já estão abertas",
+  "imagem": "https://www.ifbaiano.edu.br/unidades/santaines/files/2026/12/9733-Imagem-do-IF-Baiano-Campus-Santa-Ines.webp",
+  "leitura_min": 1,
+  "assinatura": "40c1e1136f2cc947",
+  "replica_de": "reitoria-42705"
+ },
+ {
   "id": "guanambi-18062",
   "unidade": "guanambi",
   "titulo": "IF Baiano Campus Guanambi apresentou oito trabalhos no Congresso Nacional de Irrigação e Drenagem",
@@ -258,19 +310,6 @@
   "leitura_min": 1,
   "assinatura": "2e44e4217650f6c5",
   "replica_de": null
- },
- {
-  "id": "santa-ines-29406",
-  "unidade": "santa-ines",
-  "titulo": "Campus Santa Inês oferta 162 vagas remanescentes em cursos integrados e subsequentes para 2027",
-  "link": "https://www.ifbaiano.edu.br/unidades/santaines/campus-santa-ines-oferta-162-vagas-remanescentes-em-cursos-integrados-e-subsequentes-para-2027/",
-  "data": "2026-12-09T14:25:02",
-  "modificado": "2026-12-09T14:25:04",
-  "resumo": "A seleção reúne cursos em áreas como Agropecuária, Alimentos, Informática, Secretaria Escolar, Multimeios Didáticos e Vendas; inscrições para cursos subsequentes já estão abertas",
-  "imagem": "https://www.ifbaiano.edu.br/unidades/santaines/files/2026/12/9733-Imagem-do-IF-Baiano-Campus-Santa-Ines.webp",
-  "leitura_min": 1,
-  "assinatura": "40c1e1136f2cc947",
-  "replica_de": "reitoria-42705"
  },
  {
   "id": "reitoria-42738",
@@ -533,19 +572,6 @@
   "replica_de": null
  },
  {
-  "id": "santa-ines-29347",
-  "unidade": "santa-ines",
-  "titulo": "IF Baiano – Campus Santa Inês divulga edital de matrícula, primeira chamada e lista de espera dos cursos técnicos EaD 2027",
-  "link": "https://www.ifbaiano.edu.br/unidades/santaines/if-baiano-campus-santa-ines-divulga-edital-de-matricula-para-os-cursos-tecnicos-subsequentes-a-distancia-2027/",
-  "data": "2026-12-04T08:00:00",
-  "modificado": "2026-12-04T17:59:54",
-  "resumo": "As matrículas dos candidatos convocados na primeira chamada serão realizadas de 4 a 8 de janeiro de 2027.",
-  "imagem": "https://www.ifbaiano.edu.br/unidades/santaines/files/2025/09/5560-imagem-destacada-ingresso-de-estudantes-2026.webp",
-  "leitura_min": 2,
-  "assinatura": "aacd287147b52506",
-  "replica_de": null
- },
- {
   "id": "santa-ines-29316",
   "unidade": "santa-ines",
   "titulo": "Salas Temáticas de História destacam o protagonismo feminino no IF Baiano – Campus Santa Inês",
@@ -559,19 +585,6 @@
   "replica_de": null
  },
  {
-  "id": "santa-ines-29314",
-  "unidade": "santa-ines",
-  "titulo": "IF Baiano – Campus Santa Inês oferece vagas remanescentes para cursos técnicos integrados ao Ensino Médio",
-  "link": "https://www.ifbaiano.edu.br/unidades/santaines/if-baiano-campus-santa-ines-oferece-vagas-remanescentes-para-cursos-tecnicos-integrados-ao-ensino-medio/",
-  "data": "2026-12-03T16:42:10",
-  "modificado": "2026-12-03T16:42:12",
-  "resumo": "As inscrições começam no dia 14 de dezembro, serão realizadas presencialmente e a seleção ocorrerá por ordem de chegada.",
-  "imagem": "https://www.ifbaiano.edu.br/unidades/santaines/files/2026/07/6730-Copia-de-Card-SANTA-INES-INTEGRADO-Ingresso-2027-768x960.webp",
-  "leitura_min": 3,
-  "assinatura": "918f54a166950732",
-  "replica_de": null
- },
- {
   "id": "alagoinhas-7589",
   "unidade": "alagoinhas",
   "titulo": "Processo Seletivo: matrícula da primeira chamada será de 4 a 15 de janeiro",
@@ -582,19 +595,6 @@
   "imagem": "",
   "leitura_min": 1,
   "assinatura": "0785f7813f5e2097",
-  "replica_de": null
- },
- {
-  "id": "santa-ines-29312",
-  "unidade": "santa-ines",
-  "titulo": "IF Baiano – Campus Santa Inês divulga primeira chamada para matrícula dos cursos técnicos integrados ao Ensino Médio 2027",
-  "link": "https://www.ifbaiano.edu.br/unidades/santaines/if-baiano-campus-santa-ines-divulga-primeira-chamada-para-matricula-dos-cursos-tecnicos-integrados-ao-ensino-medio-2027/",
-  "data": "2026-12-03T15:21:17",
-  "modificado": "2026-12-03T15:21:18",
-  "resumo": "Os candidatos convocados deverão realizar a matrícula no período de 14 a 22 de dezembro de 2026, observando as orientações específicas para cada grupo.",
-  "imagem": "https://www.ifbaiano.edu.br/unidades/santaines/files/2026/07/6730-Copia-de-Card-SANTA-INES-INTEGRADO-Ingresso-2027-768x960.webp",
-  "leitura_min": 2,
-  "assinatura": "238d44010e20195c",
   "replica_de": null
  },
  {
