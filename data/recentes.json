@@ -1,5 +1,18 @@
 [
  {
+  "id": "itapetinga-45759",
+  "unidade": "itapetinga",
+  "titulo": "Vem aí o Congresso de Pesquisa, Ensino e Extensão (COPENSE) do Campus Itapetinga",
+  "link": "https://www.ifbaiano.edu.br/unidades/itapetinga/2026/12/18/vem-ai-o-congresso-de-pesquisa-ensino-e-extensao-copense-do-campus-itapetinga/",
+  "data": "2026-12-18T12:05:01",
+  "modificado": "2026-12-18T12:05:03",
+  "resumo": "O Instituto Federal Baiano (IF Baiano) – Campus Itapetinga realizará, nos dias 08, 09 e 10 de junho de 2027, o Congresso de Pesquisa, Ensino e Extensão (COPENSE). Com o tema “Conhecimentos que transformam”, o congresso se consolida como o…",
+  "imagem": "https://www.ifbaiano.edu.br/unidades/itapetinga/files/2026/12/SITE-1-DIVULGACAO.webp",
+  "leitura_min": 1,
+  "assinatura": "830c0e25d6530c29",
+  "replica_de": null
+ },
+ {
   "id": "santa-ines-29457",
   "unidade": "santa-ines",
   "titulo": "Primeira turma do Curso Técnico em Informática recebe homenagem no Campus Santa Inês",
@@ -1045,7 +1058,7 @@
   "titulo": "SELEÇÃO ESTUDANTES PARA O CIÊNCIA ITINERANTE",
   "link": "https://www.ifbaiano.edu.br/unidades/catu/2026/11/23/selecao-estudantes-para-o-ciencia-itinerante/",
   "data": "2026-11-23T13:40:08",
-  "modificado": "2026-12-15T15:02:41",
+  "modificado": "2026-12-18T12:30:21",
   "resumo": "Foi publicado hoje o edital 30/2026 referente ao Processo Seletivo para Ingresso de Discentes no Programa Ciência Itinerante. O Programa Ciência Itinerante (PCI) é um projeto que objetiva a popularização das ciências e do conhecimento nos…",
   "imagem": "",
   "leitura_min": 1,
@@ -3884,19 +3897,6 @@
   "imagem": "https://www.ifbaiano.edu.br/unidades/teixeira/files/2026/08/2346-20260826_101658-768x1024.webp",
   "leitura_min": 1,
   "assinatura": "964fa946a82d1f86",
-  "replica_de": null
- },
- {
-  "id": "teixeira-de-freitas-16941",
-  "unidade": "teixeira-de-freitas",
-  "titulo": "IF Baiano – Campus Teixeira de Freitas conclui capacitação em CEFIR/CAR para fortalecimento da ATER no Extremo Sul da Bahia",
-  "link": "https://www.ifbaiano.edu.br/unidades/teixeira/if-baiano-campus-teixeira-de-freitas-conclui-capacitacao-em-cefir-car-para-fortalecimento-da-ater-no-extremo-sul-da-bahia/",
-  "data": "2026-08-31T11:50:34",
-  "modificado": "2026-08-31T11:50:35",
-  "resumo": "O Instituto Federal Baiano (IF Baiano) – Campus Teixeira de Freitas concluiu, no dia 28 de agosto, o Curso de Capacitação em Cadastro Estadual Florestal de Imóveis Rurais (CEFIR) e Cadastro Ambiental Rural (CAR). Realizada entre os dias 24…",
-  "imagem": "https://www.ifbaiano.edu.br/unidades/teixeira/files/2026/08/7775-IMG_5485-768x1024.webp",
-  "leitura_min": 2,
-  "assinatura": "432e85b77558edaf",
   "replica_de": null
  }
 ]
