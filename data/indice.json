@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-17T13:04:03-03:00",
- "coleta_ate": "2026-12-17T13:03:33-03:00",
- "total": 8609,
+ "atualizado_em": "2026-12-18T06:50:14-03:00",
+ "coleta_ate": "2026-12-18T06:49:45-03:00",
+ "total": 8611,
  "unidades": [
   {
    "slug": "reitoria",
@@ -103,7 +103,7 @@
    "slug": "santa-ines",
    "nome": "Santa Inês",
    "portal": "https://www.ifbaiano.edu.br/unidades/santaines",
-   "total": 109,
+   "total": 110,
    "marcas": {
     "horizontal": "assets/marcas/santa-ines-horizontal.png",
     "horizontal_branca": "assets/marcas/santa-ines-horizontal-branca.png",
@@ -151,7 +151,7 @@
    "slug": "urucuca",
    "nome": "Uruçuca",
    "portal": "https://www.ifbaiano.edu.br/unidades/urucuca",
-   "total": 51,
+   "total": 52,
    "marcas": {
     "horizontal": "assets/marcas/urucuca-horizontal.png",
     "horizontal_branca": "assets/marcas/urucuca-horizontal-branca.png",
@@ -188,7 +188,7 @@
   {
    "mes": "2026-12",
    "arquivo": "noticias/2026/2026-12.json",
-   "total": 54,
+   "total": 56,
    "por_unidade": {
     "alagoinhas": 1,
     "bom-jesus-da-lapa": 1,
@@ -197,9 +197,9 @@
     "itaberaba": 1,
     "itapetinga": 2,
     "reitoria": 18,
-    "santa-ines": 17,
+    "santa-ines": 18,
     "senhor-do-bonfim": 3,
-    "urucuca": 6
+    "urucuca": 7
    }
   },
   {
