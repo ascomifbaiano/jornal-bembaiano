@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-18T12:57:37-03:00",
- "coleta_ate": "2026-12-18T12:57:02-03:00",
- "total": 8612,
+ "atualizado_em": "2026-12-19T12:11:56-03:00",
+ "coleta_ate": "2026-12-19T12:11:23-03:00",
+ "total": 8613,
  "unidades": [
   {
    "slug": "reitoria",
@@ -91,7 +91,7 @@
    "slug": "itapetinga",
    "nome": "Itapetinga",
    "portal": "https://www.ifbaiano.edu.br/unidades/itapetinga",
-   "total": 813,
+   "total": 814,
    "marcas": {
     "horizontal": "assets/marcas/itapetinga-horizontal.png",
     "horizontal_branca": "assets/marcas/itapetinga-horizontal-branca.png",
@@ -188,14 +188,14 @@
   {
    "mes": "2026-12",
    "arquivo": "noticias/2026/2026-12.json",
-   "total": 57,
+   "total": 58,
    "por_unidade": {
     "alagoinhas": 1,
     "bom-jesus-da-lapa": 1,
     "governador-mangabeira": 1,
     "guanambi": 4,
     "itaberaba": 1,
-    "itapetinga": 3,
+    "itapetinga": 4,
     "reitoria": 18,
     "santa-ines": 18,
     "senhor-do-bonfim": 3,
