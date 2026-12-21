@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-21T07:51:22-03:00",
- "coleta_ate": "2026-12-21T07:50:50-03:00",
- "total": 8613,
+ "atualizado_em": "2026-12-21T16:27:50-03:00",
+ "coleta_ate": "2026-12-21T16:27:21-03:00",
+ "total": 8616,
  "unidades": [
   {
    "slug": "reitoria",
    "nome": "Reitoria",
    "portal": "https://ifbaiano.edu.br/portal",
-   "total": 1940,
+   "total": 1942,
    "marcas": {
     "horizontal": "assets/marcas/reitoria-horizontal.png",
     "horizontal_branca": "assets/marcas/reitoria-horizontal-branca.png",
@@ -31,7 +31,7 @@
    "slug": "bom-jesus-da-lapa",
    "nome": "Bom Jesus da Lapa",
    "portal": "https://www.ifbaiano.edu.br/unidades/lapa",
-   "total": 1353,
+   "total": 1354,
    "marcas": {
     "horizontal": "assets/marcas/bom-jesus-da-lapa-horizontal.png",
     "horizontal_branca": "assets/marcas/bom-jesus-da-lapa-horizontal-branca.png",
@@ -188,15 +188,15 @@
   {
    "mes": "2026-12",
    "arquivo": "noticias/2026/2026-12.json",
-   "total": 58,
+   "total": 61,
    "por_unidade": {
     "alagoinhas": 1,
-    "bom-jesus-da-lapa": 1,
+    "bom-jesus-da-lapa": 2,
     "governador-mangabeira": 1,
     "guanambi": 4,
     "itaberaba": 1,
     "itapetinga": 4,
-    "reitoria": 18,
+    "reitoria": 20,
     "santa-ines": 18,
     "senhor-do-bonfim": 3,
     "urucuca": 7
