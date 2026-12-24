@@ -1,5 +1,31 @@
 [
  {
+  "id": "santa-ines-29489",
+  "unidade": "santa-ines",
+  "titulo": "IF Baiano – Campus Santa Inês articula parceria para oferta de cursos técnicos em Ubaíra",
+  "link": "https://www.ifbaiano.edu.br/unidades/santaines/if-baiano-campus-santa-ines-articula-parceria-para-oferta-de-cursos-tecnicos-em-ubaira/",
+  "data": "2026-12-23T17:44:55",
+  "modificado": "2026-12-23T17:44:56",
+  "resumo": "Iniciativa busca ampliar o acesso à educação profissional gratuita, por meio da oferta de cursos técnicos na modalidade de Educação a Distância (EaD) semipresencial.",
+  "imagem": "",
+  "leitura_min": 2,
+  "assinatura": "c08e9355eaddcbdb",
+  "replica_de": null
+ },
+ {
+  "id": "santa-ines-29483",
+  "unidade": "santa-ines",
+  "titulo": "IF Baiano – Campus Santa Inês oferta 116 vagas para a Residência Estudantil em 2027",
+  "link": "https://www.ifbaiano.edu.br/unidades/santaines/if-baiano-campus-santa-ines-oferta-116-vagas-para-a-residencia-estudantil-em-2027/",
+  "data": "2026-12-23T16:52:42",
+  "modificado": "2026-12-23T16:52:44",
+  "resumo": "Inscrições serão realizadas de 5 a 15 de janeiro de 2027, exclusivamente por e-mail.",
+  "imagem": "https://www.ifbaiano.edu.br/unidades/santaines/files/2011/05/escola.jpg",
+  "leitura_min": 2,
+  "assinatura": "cadd289b3d150595",
+  "replica_de": null
+ },
+ {
   "id": "santa-ines-29478",
   "unidade": "santa-ines",
   "titulo": "IF Baiano – Campus Santa Inês retifica Edital e prorroga prazo de matrícula pelo Balcão Digital",
@@ -3871,32 +3897,6 @@
   "imagem": "https://www.ifbaiano.edu.br/unidades/itapetinga/files/2026/09/9101-Vagas-Remanescentes_Resultado-Definitivo-da-Banca-768x432.webp",
   "leitura_min": 1,
   "assinatura": "23b4553e365d991c",
-  "replica_de": null
- },
- {
-  "id": "itaberaba-10057",
-  "unidade": "itaberaba",
-  "titulo": "Campus Itaberaba abre período de Renovação de Matrícula 2026.2 para Cursos Técnicos EaD (Edital 40/2026)",
-  "link": "https://www.ifbaiano.edu.br/unidades/itaberaba/2026/09/06/renovacao-de-matricula-ead-2026-2-edital-40-2026/",
-  "data": "2026-09-06T02:57:34",
-  "modificado": "2026-09-06T03:05:27",
-  "resumo": "O DIRETOR-GERAL DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA BAIANO – CAMPUS ITABERABA, nomeado pela Portaria nº 300, de 19 de março de 2026, publicada no DOU em 23 de março de 2026, e consoante as atribuições delegadas pela…",
-  "imagem": "",
-  "leitura_min": 2,
-  "assinatura": "da00c4388ac56d31",
-  "replica_de": null
- },
- {
-  "id": "santa-ines-28385",
-  "unidade": "santa-ines",
-  "titulo": "IF Baiano – Campus Santa Inês abre Processo Seletivo para Cursos Técnicos Integrados",
-  "link": "https://www.ifbaiano.edu.br/unidades/santaines/if-baiano-campus-santa-ines-abre-processo-seletivo-2026-para-cursos-tecnicos-integrados-2/",
-  "data": "2026-09-04T10:24:51",
-  "modificado": "2026-09-15T08:43:21",
-  "resumo": "Inscrições a partir de 3 de agosto para ingressar nos cursos técnicos em Agropecuária, Alimentos, Informática e Zootecnia integrados ao Ensino Médio",
-  "imagem": "https://www.ifbaiano.edu.br/unidades/santaines/files/2026/07/6325-imagem-destacada-ingresso-estudantes-2027-768x432.webp",
-  "leitura_min": 2,
-  "assinatura": "70d90429661144e5",
   "replica_de": null
  }
 ]

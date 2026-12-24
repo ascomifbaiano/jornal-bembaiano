@@ -1,7 +1,7 @@
 {
- "atualizado_em": "2026-12-23T13:52:55-03:00",
- "coleta_ate": "2026-12-23T13:52:22-03:00",
- "total": 8626,
+ "atualizado_em": "2026-12-24T07:39:39-03:00",
+ "coleta_ate": "2026-12-24T07:39:08-03:00",
+ "total": 8628,
  "unidades": [
   {
    "slug": "reitoria",
@@ -103,7 +103,7 @@
    "slug": "santa-ines",
    "nome": "Santa Inês",
    "portal": "https://www.ifbaiano.edu.br/unidades/santaines",
-   "total": 112,
+   "total": 114,
    "marcas": {
     "horizontal": "assets/marcas/santa-ines-horizontal.png",
     "horizontal_branca": "assets/marcas/santa-ines-horizontal-branca.png",
@@ -188,7 +188,7 @@
   {
    "mes": "2026-12",
    "arquivo": "noticias/2026/2026-12.json",
-   "total": 71,
+   "total": 73,
    "por_unidade": {
     "alagoinhas": 1,
     "bom-jesus-da-lapa": 4,
@@ -197,7 +197,7 @@
     "itaberaba": 1,
     "itapetinga": 4,
     "reitoria": 24,
-    "santa-ines": 20,
+    "santa-ines": 22,
     "senhor-do-bonfim": 3,
     "urucuca": 9
    }
