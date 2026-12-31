@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-30T14:18:44-03:00",
- "coleta_ate": "2026-12-30T14:18:12-03:00",
- "total": 8643,
+ "atualizado_em": "2026-12-31T08:15:25-03:00",
+ "coleta_ate": "2026-12-31T08:14:57-03:00",
+ "total": 8644,
  "unidades": [
   {
    "slug": "reitoria",
    "nome": "Reitoria",
    "portal": "https://ifbaiano.edu.br/portal",
-   "total": 1947,
+   "total": 1948,
    "marcas": {
     "horizontal": "assets/marcas/reitoria-horizontal.png",
     "horizontal_branca": "assets/marcas/reitoria-horizontal-branca.png",
@@ -188,7 +188,7 @@
   {
    "mes": "2026-12",
    "arquivo": "noticias/2026/2026-12.json",
-   "total": 79,
+   "total": 80,
    "por_unidade": {
     "alagoinhas": 1,
     "bom-jesus-da-lapa": 5,
@@ -196,7 +196,7 @@
     "guanambi": 4,
     "itaberaba": 3,
     "itapetinga": 4,
-    "reitoria": 25,
+    "reitoria": 26,
     "santa-ines": 23,
     "senhor-do-bonfim": 4,
     "urucuca": 9
