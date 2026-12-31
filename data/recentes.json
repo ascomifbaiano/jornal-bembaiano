@@ -1,5 +1,18 @@
 [
  {
+  "id": "reitoria-43065",
+  "unidade": "reitoria",
+  "titulo": "IF BAIANO | BALANÇO 2026: IF Baiano amplia a formação profissional extensionista e fortalece as ações culturais",
+  "link": "https://ifbaiano.edu.br/portal/if-baiano-balanco-2026-if-baiano-amplia-a-formacao-profissional-extensionista-e-fortalece-as-acoes-culturais/",
+  "data": "2026-12-31T09:34:55",
+  "modificado": "2026-12-31T09:34:57",
+  "resumo": "Oferta de 594 vagas em cursos de qualificação profissional nos novos campi, ampliação do Programa Mulheres Mil e crescimento da participação no FAMIF estão entre os destaques do ano. A ampliação do acesso à educação profissional, a…",
+  "imagem": "https://ifbaiano.edu.br/portal/wp-content/uploads/2026/12/IMG_0659.webp",
+  "leitura_min": 4,
+  "assinatura": "bfa72b3edfafd125",
+  "replica_de": null
+ },
+ {
   "id": "reitoria-43050",
   "unidade": "reitoria",
   "titulo": "IF BAIANO | BALANÇO 2026: Pesquisa, Inovação e Pós-Graduação: produção científica e democratização do conhecimento marcam 2026 no IF Baiano",
@@ -3850,10 +3863,10 @@
  {
   "id": "itaberaba-10067",
   "unidade": "itaberaba",
-  "titulo": "Apoio a Necessidades Emergenciais de Estudantes: Abertas Inscrições para o PAE (Edital 43/2026)",
+  "titulo": "Programa de Auxílios Eventuais (PAE) – Edital 43/2026",
   "link": "https://www.ifbaiano.edu.br/unidades/itaberaba/2026/09/09/pae-2026-edital-43-2026/",
   "data": "2026-09-09T16:38:27",
-  "modificado": "2026-12-29T15:23:31",
+  "modificado": "2026-12-31T13:04:30",
   "resumo": "O DIRETOR-GERAL DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA BAIANO – CAMPUS ITABERABA, nomeado pela Portaria nº 300, de 19 de março de 2026, publicada no DOU em 23 de março de 2026, no uso de suas atribuições, e em conformidade…",
   "imagem": "",
   "leitura_min": 2,
@@ -3863,10 +3876,10 @@
  {
   "id": "itaberaba-10065",
   "unidade": "itaberaba",
-  "titulo": "Estímulo ao Protagonismo Estudantil: Lançada Seleção para o PROPAC (Edital 42/2026)",
+  "titulo": "Programa de Incentivo à Participação Político-Acadêmica (PROPAC) – Edital 42/2026",
   "link": "https://www.ifbaiano.edu.br/unidades/itaberaba/2026/09/09/propac-2026-edital-42-2026/",
   "data": "2026-09-09T16:32:19",
-  "modificado": "2026-12-29T15:23:35",
+  "modificado": "2026-12-31T13:04:43",
   "resumo": "O DIRETOR-GERAL DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA BAIANO – CAMPUS ITABERABA, nomeado pela Portaria nº 300, de 19 de março de 2026, publicada no DOU em 23 de março de 2026, no uso de suas atribuições, e em conformidade…",
   "imagem": "",
   "leitura_min": 2,
@@ -3876,27 +3889,14 @@
  {
   "id": "itaberaba-10063",
   "unidade": "itaberaba",
-  "titulo": "Apoio a Atividades Artísticas e Esportivas: Inscrições Abertas para o PINCEL (Edital 41/2026)",
+  "titulo": "Programa de Incentivo à Cultura, Esporte e Lazer (PINCEL) – Edital 41/2026",
   "link": "https://www.ifbaiano.edu.br/unidades/itaberaba/2026/09/09/pincel-2026-edital-41-2026/",
   "data": "2026-09-09T16:30:10",
-  "modificado": "2026-12-29T15:23:51",
+  "modificado": "2026-12-31T13:04:39",
   "resumo": "O DIRETOR-GERAL DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA BAIANO – CAMPUS ITABERABA, nomeado pela Portaria nº 300, de 19 de março de 2026, publicada no DOU em 23 de março de 2026, no uso de suas atribuições, e em conformidade…",
   "imagem": "",
   "leitura_min": 2,
   "assinatura": "d60d046842fd4f33",
-  "replica_de": null
- },
- {
-  "id": "bom-jesus-da-lapa-30839",
-  "unidade": "bom-jesus-da-lapa",
-  "titulo": "IF Baiano abre inscrições para o Exame de Proficiência em Língua Inglesa",
-  "link": "https://www.ifbaiano.edu.br/unidades/lapa/2026/09/09/if-baiano-abre-inscricoes-para-o-exame-de-proficiencia-em-lingua-inglesa/",
-  "data": "2026-09-09T11:19:48",
-  "modificado": "2026-09-09T11:19:49",
-  "resumo": "O Instituto Federal Baiano está com inscrições abertas para o Exame de Proficiência em Língua Inglesa (EPLI) – Edição 2026. A iniciativa é coordenada pelo Instituto Federal de São Paulo (IFSP), com o apoio da Secretaria de Educação…",
-  "imagem": "https://www.ifbaiano.edu.br/unidades/lapa/files/2026/09/3567-WhatsApp-Image-2026-09-08-at-13.47.55-683x1024.webp",
-  "leitura_min": 2,
-  "assinatura": "5b20a97dde0b4382",
   "replica_de": null
  }
 ]
