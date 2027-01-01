@@ -1,13 +1,13 @@
 {
- "atualizado_em": "2026-12-31T14:30:52-03:00",
- "coleta_ate": "2026-12-31T14:30:22-03:00",
- "total": 8645,
+ "atualizado_em": "2027-01-01T14:44:08-03:00",
+ "coleta_ate": "2027-01-01T14:43:37-03:00",
+ "total": 8646,
  "unidades": [
   {
    "slug": "reitoria",
    "nome": "Reitoria",
    "portal": "https://ifbaiano.edu.br/portal",
-   "total": 1949,
+   "total": 1950,
    "marcas": {
     "horizontal": "assets/marcas/reitoria-horizontal.png",
     "horizontal_branca": "assets/marcas/reitoria-horizontal-branca.png",
@@ -185,6 +185,14 @@
   }
  ],
  "meses": [
+  {
+   "mes": "2027-01",
+   "arquivo": "noticias/2027/2027-01.json",
+   "total": 1,
+   "por_unidade": {
+    "reitoria": 1
+   }
+  },
   {
    "mes": "2026-12",
    "arquivo": "noticias/2026/2026-12.json",
